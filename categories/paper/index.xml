@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Paper on Heiko Knospe</title>
+    <link>https://knospe.github.io/categories/paper/</link>
+    <description>Recent content in Paper on Heiko Knospe</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 16 Nov 2026 00:00:00 +0000</lastBuildDate>
+    
+	    <atom:link href="https://knospe.github.io/categories/paper/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Preprint on refined random matrix conjectures for zeros of p-adic L-functions</title>
+      <link>https://knospe.github.io/post/randommatrix/</link>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/randommatrix/</guid>
+      <description>&lt;p&gt;The paper gives the statistics and refined random matrix conjectures for zeros of Iwasawa power series associated to quadratic Dirichlet characters. The preprint &lt;a href=&#34;https://arxiv.org/abs/2611.17706&#34; target=&#34;_blank&#34;&gt;is available here&lt;/a&gt;. The code and the data &lt;a href=&#34;https://github.com/knospe/iwasawa-power-series&#34; target=&#34;_blank&#34;&gt;is available here&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Paper on special values of p-adic L-functions and Iwasawa λ-invariants of Dirichlet characters</title>
+      <link>https://knospe.github.io/post/lambda3/</link>
+      <pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/lambda3/</guid>
+      <description>&lt;p&gt;The paper includes new and easily computable criteria to distinguish between the cases λ=0, λ=1, λ=2 and λ≥3. In particular, I look at the case where the p-adic L-function and the Iwasawa power series have a trivial (exceptional) zero. The open access article &lt;a href=&#34;https://link.springer.com/article/10.1007/s40993-026-00762-x&#34; target=&#34;_blank&#34;&gt;is available here&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Preprint on multiplicative non-Hecke twists of motivic L-functions and Euler products</title>
+      <link>https://knospe.github.io/post/euler/</link>
+      <pubDate>Mon, 04 Aug 2025 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/euler/</guid>
+      <description>&lt;p&gt;We investigate the twisting of motivic $L$-functions
+by a family of multiplicative characters $\psi$, defined on prime ideals $\mathfrak{p}$ via $\psi(p)=\alpha^{N(\mathfrak{p})}$ for a fixed $\alpha \in \mathbb{C}$. One can extend
+ $\psi$ to a continuous non-Hecke character on the idele group of a number field.  For $|\alpha|&amp;lt;1$, the resulting $\psi$-twisted $L$-function  has interesting  analytic properties: an enhanced half-plane of absolute convergence, preservation of the Euler product structure, and
+ meromorphic continuation to the complex plane. We give applications to
+  Dirichlet $L$-functions and $L$-functions associated to modular forms. Furthermore, we show that $\psi$-twisting allows the construction of convergent $p$-adic Dirichlet series and $p$-adic Euler products. &lt;a href=&#34;https://arxiv.org/abs/2508.02607&#34; target=&#34;_blank&#34;&gt;The preprint is available here&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Preprint on special values of p-adic L-functions and Iwasawa λ-invariants of Dirichlet characters</title>
+      <link>https://knospe.github.io/post/lambda2/</link>
+      <pubDate>Fri, 12 Jan 2024 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/lambda2/</guid>
+      <description>&lt;p&gt;I wrote an article on special values of p-adic L-functions and Iwasawa lambda-invariants of Dirichlet characters. The paper includes new and easily computable criteria to distinguish between the cases λ=0, λ=1, λ=2 and λ≥3. In particular, I look at the case where the p-adic L-function and the Iwasawa power series have a trivial (exceptional) zero. The preprint &lt;a href=&#34;https://arxiv.org/abs/2401.06100&#34; target=&#34;_blank&#34;&gt;is available here&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Paper on Iwasawa lambda-invariants for abelian number fields</title>
+      <link>https://knospe.github.io/post/lambda/</link>
+      <pubDate>Thu, 20 Apr 2023 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/lambda/</guid>
+      <description>&lt;p&gt;We study the Iwasawa $\lambda$-invariants of Dirichlet characters $\chi$ of any order and generalize a prediction of Ellenberg, Jain and Venkatesh using random matrix heuristics. We vary $\chi$ where both the order of $\chi$ and the prime $p$ are fixed, and vary $p$ for a fixed character $\chi$. Furthermore, we study the proportion of $\chi$-regular and $F$-regular primes, where $F$ is a totally real abelian number field. We provide numerical evidence for our predictions and tabulate the values of the $\lambda$-invariant for every character of conductor $&amp;lt; 1000$ and odd primes of small size. The paper is published in the AMS journal Mathematics of Computation. The preprint &lt;a href=&#34;https://arxiv.org/abs/2207.06287&#34; target=&#34;_blank&#34;&gt;is available here&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Paper on Dirichlet Series Expansions of p-adic L-Functions</title>
+      <link>https://knospe.github.io/post/dirichlet/</link>
+      <pubDate>Thu, 04 Feb 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/dirichlet/</guid>
+      <description>&lt;p&gt;We study $p$-adic $L$-functions $L_p(s,\chi)$ for Dirichlet characters $\chi$.&lt;/p&gt;
+
+&lt;p&gt;We show that $L_p(s,\chi)$ has a Dirichlet series expansion for each regularization parameter $c$ that is prime to $p$ and the conductor of $\chi$.
+The expansion is proved by transforming a known formula for $p$-adic $L$-functions and by controlling the limiting behavior.
+A finite number of Euler factors can be factored off  in a natural manner from the $p$-adic Dirchlet series.
+We also provide an alternative proof of the expansion using $p$-adic measures and give an explicit formula for the values of the regularized Bernoulli distribution.
+The result is particularly simple for $c=2$, where we obtain a Dirichlet series expansion that is similar to the complex case.&lt;/p&gt;
+
+&lt;p&gt;The paper is published in the journal &lt;em&gt;Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg&lt;/em&gt;. The paper &lt;a href=&#34;http://link.springer.com/article/10.1007/s12188-021-00244-0&#34; target=&#34;_blank&#34;&gt;is available here&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Preprint on Measures and p-adic L-Functions</title>
+      <link>https://knospe.github.io/post/preprint/</link>
+      <pubDate>Wed, 30 Dec 2020 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/preprint/</guid>
+      <description>&lt;p&gt;We consider Bernoulli distributions and their regularizations, which are measures on the $p$-adic integers $\mathbb{Z}_p$. It is well known that their Mellin transform can be used to define
+$p$-adic $L$-functions. We show that for $p&amp;gt;2$ one of the regularized Bernoulli distributions is particularly simple and equal to a measure on $\mathbb{Z}_p$ that takes the values $\pm \frac{1}{2}$ on clopen balls. We apply this to $p$-adic $L$-functions for Dirichlet characters of $p$-power conductor and obtain Dirichlet series expansions similar to the complex case. Such expansions were studied by D. Delbourgo, and this contribution provides an approach via $p$-adic measures.&lt;/p&gt;
+
+&lt;p&gt;The preprint &lt;a href=&#34;https://arxiv.org/abs/2012.15271&#34; target=&#34;_blank&#34;&gt;is available here&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Projects on Heiko Knospe</title>
+    <link>https://knospe.github.io/project/</link>
+    <description>Recent content in Projects on Heiko Knospe</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 01 Sep 2025 00:00:00 +0000</lastBuildDate>
+    
+	    <atom:link href="https://knospe.github.io/project/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>mathe:buddy</title>
+      <link>https://knospe.github.io/project/freiraum/</link>
+      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/project/freiraum/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Aufgabenpool</title>
+      <link>https://knospe.github.io/project/aufgabenpool/</link>
+      <pubDate>Wed, 01 Sep 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/project/aufgabenpool/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>HM4MINT.nrw</title>
+      <link>https://knospe.github.io/project/hm4mint/</link>
+      <pubDate>Wed, 27 Apr 2016 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/project/hm4mint/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>OMBplus</title>
+      <link>https://knospe.github.io/project/ombplus/</link>
+      <pubDate>Wed, 27 Apr 2016 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/project/ombplus/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Mirrornauts</title>
+      <link>https://knospe.github.io/project/mirrornauts/</link>
+      <pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/project/mirrornauts/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Moodle</title>
+      <link>https://knospe.github.io/project/moodle/</link>
+      <pubDate>Wed, 27 Apr 2016 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/project/moodle/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Cisco Netacad</title>
+      <link>https://knospe.github.io/project/cisco/</link>
+      <pubDate>Mon, 24 Feb 2020 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/project/cisco/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

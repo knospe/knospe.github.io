@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>p-adic Dirichlet expansion on Heiko Knospe</title>
+    <link>https://knospe.github.io/tags/p-adic-dirichlet-expansion/</link>
+    <description>Recent content in p-adic Dirichlet expansion on Heiko Knospe</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 04 Feb 2021 00:00:00 +0000</lastBuildDate>
+    
+	    <atom:link href="https://knospe.github.io/tags/p-adic-dirichlet-expansion/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Paper on Dirichlet Series Expansions of p-adic L-Functions</title>
+      <link>https://knospe.github.io/post/dirichlet/</link>
+      <pubDate>Thu, 04 Feb 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/dirichlet/</guid>
+      <description>&lt;p&gt;We study $p$-adic $L$-functions $L_p(s,\chi)$ for Dirichlet characters $\chi$.&lt;/p&gt;
+
+&lt;p&gt;We show that $L_p(s,\chi)$ has a Dirichlet series expansion for each regularization parameter $c$ that is prime to $p$ and the conductor of $\chi$.
+The expansion is proved by transforming a known formula for $p$-adic $L$-functions and by controlling the limiting behavior.
+A finite number of Euler factors can be factored off  in a natural manner from the $p$-adic Dirchlet series.
+We also provide an alternative proof of the expansion using $p$-adic measures and give an explicit formula for the values of the regularized Bernoulli distribution.
+The result is particularly simple for $c=2$, where we obtain a Dirichlet series expansion that is similar to the complex case.&lt;/p&gt;
+
+&lt;p&gt;The paper is published in the journal &lt;em&gt;Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg&lt;/em&gt;. The paper &lt;a href=&#34;http://link.springer.com/article/10.1007/s12188-021-00244-0&#34; target=&#34;_blank&#34;&gt;is available here&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

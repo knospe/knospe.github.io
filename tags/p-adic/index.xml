@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>p-adic on Heiko Knospe</title>
+    <link>https://knospe.github.io/tags/p-adic/</link>
+    <description>Recent content in p-adic on Heiko Knospe</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 13 Sep 2022 12:00:00 +0000</lastBuildDate>
+    
+	    <atom:link href="https://knospe.github.io/tags/p-adic/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Distributions of Iwasawa lambda-invariants for Dirichlet Characters</title>
+      <link>https://knospe.github.io/talk0/dmv2022/</link>
+      <pubDate>Tue, 13 Sep 2022 12:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/talk0/dmv2022/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Measures and Series Expansions of p-adic L-Functions for Dirichlet Characters</title>
+      <link>https://knospe.github.io/talk0/dmv2021/</link>
+      <pubDate>Wed, 29 Sep 2021 11:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/talk0/dmv2021/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>The p-adic zeta function and a p-adic Euler constant</title>
+      <link>https://knospe.github.io/talk0/dmv2019/</link>
+      <pubDate>Wed, 25 Sep 2019 17:30:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/talk0/dmv2019/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>The p-adic integers and their topology</title>
+      <link>https://knospe.github.io/p-adic/</link>
+      <pubDate>Sat, 20 Apr 2019 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/p-adic/</guid>
+      <description>
+
+&lt;p&gt;The $p$-adic integers $\mathbb{Z}_p = \varprojlim \mathbb{Z}/p^n\mathbb{Z} $ are a compact, totally disconnected Hausdorff space, i.e., a Stone space. The figures show the clopen (closed and open) subsets $a+p^n \mathbb{Z}_p$ for $p=3, 5, 7$ and $n=1,2,3,\dots$&lt;/p&gt;
+
+&lt;hr /&gt;
+
+&lt;h3 id=&#34;p-3&#34;&gt;$p=3$ :&lt;/h3&gt;
+
+&lt;p&gt;&lt;img src=&#34;circles3h1.png&#34; alt=&#34;Z/3&#34; /&gt;
+&lt;img src=&#34;circles3h2.png&#34; alt=&#34;Z/9&#34; /&gt;
+ &lt;img src=&#34;circles3h3.png&#34; alt=&#34;z/27&#34; /&gt;
+ &lt;img src=&#34;circles3h4.png&#34; alt=&#34;z/81&#34; /&gt;
+ &lt;img src=&#34;circles3h5.png&#34; alt=&#34;z/243&#34; /&gt;&lt;/p&gt;
+
+&lt;hr /&gt;
+
+&lt;h3 id=&#34;p-5&#34;&gt;$p=5$ :&lt;/h3&gt;
+
+&lt;p&gt;&lt;img src=&#34;circles5h1.png&#34; alt=&#34;Z/5&#34; /&gt;
+&lt;img src=&#34;circles5h2.png&#34; alt=&#34;Z/25&#34; /&gt;
+&lt;img src=&#34;circles5h3.png&#34; alt=&#34;z/125&#34; /&gt;&lt;/p&gt;
+
+&lt;hr /&gt;
+
+&lt;h3 id=&#34;p-7&#34;&gt;$p=7$ :&lt;/h3&gt;
+
+&lt;p&gt;&lt;img src=&#34;circles7h1.png&#34; alt=&#34;Z/7&#34; /&gt;
+&lt;img src=&#34;circles7h2.png&#34; alt=&#34;Z/49&#34; /&gt;
+&lt;img src=&#34;circles7h3.png&#34; alt=&#34;z/343&#34; /&gt;&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

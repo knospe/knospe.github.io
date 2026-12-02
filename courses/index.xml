@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Courses on Heiko Knospe</title>
+    <link>https://knospe.github.io/courses/</link>
+    <description>Recent content in Courses on Heiko Knospe</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
+    <language>en-us</language>
+    
+	    <atom:link href="https://knospe.github.io/courses/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Mathematik 1</title>
+      <link>https://knospe.github.io/courses/ma1/</link>
+      <pubDate>Sun, 09 Sep 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/courses/ma1/</guid>
+      <description>
+
+&lt;p&gt;Der Kurs orientiert sich an &lt;a href=&#34;https://hm4mint.nrw&#34; target=&#34;_blank&#34;&gt;&lt;em&gt;Höhere Mathematik I online&lt;/em&gt;&lt;/a&gt;, ein Verbundprojekt von 17 Hochschulen in Nordrhein-Westfalen.&lt;/p&gt;
+
+&lt;h1 id=&#34;inhalt&#34;&gt;Inhalt&lt;/h1&gt;
+
+&lt;h3 id=&#34;grundlagen&#34;&gt;Grundlagen&lt;/h3&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Mengen, Zahlen, Summen, Produkte, Fakultät, Binomialkoeffizienten&lt;/li&gt;
+&lt;li&gt;Reelle Zahlen, Anordnung, Intervalle, Betrag, Vollständigkeit&lt;/li&gt;
+&lt;li&gt;Aussagenlogik&lt;/li&gt;
+&lt;li&gt;Vollständige Induktion&lt;/li&gt;
+&lt;li&gt;Abbildungen und ihre Eigenschaften&lt;/li&gt;
+&lt;li&gt;Reelle Funktionen, Beschränktheit, Monotonie, Umkehrfunktion&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&#34;elementare-funktionen&#34;&gt;Elementare Funktionen&lt;/h3&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Polynome und rationale Funktionen&lt;/li&gt;
+&lt;li&gt;Potenz-, Wurzel-, Exponential-, Logarithmusfunktionen&lt;/li&gt;
+&lt;li&gt;Trigonometrische Funktionen&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&#34;komplexe-zahlen&#34;&gt;Komplexe Zahlen&lt;/h3&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Definition und Rechenregeln&lt;/li&gt;
+&lt;li&gt;Komplexe Folgen und Reihen&lt;/li&gt;
+&lt;li&gt;Komplexe Potenzreihen&lt;/li&gt;
+&lt;li&gt;Komplexe Darstellung von Schwingungen&lt;br /&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&#34;folgen-reihen-und-stetigkeit&#34;&gt;Folgen, Reihen und Stetigkeit&lt;/h3&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Reelle Folgen und Grenzwerte&lt;/li&gt;
+&lt;li&gt;Reihen und Konvergenzkriterien&lt;/li&gt;
+&lt;li&gt;Potenzreihen und Konvergenzradius&lt;/li&gt;
+&lt;li&gt;Grenzwerte von Funktionswerten&lt;/li&gt;
+&lt;li&gt;Stetigkeit und Eigenschaften stetiger Funktionen&lt;/li&gt;
+&lt;li&gt;Asymptoten&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&#34;differentialrechnung&#34;&gt;Differentialrechnung&lt;/h3&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Differenzierbarkeit und Ableitung&lt;/li&gt;
+&lt;li&gt;Ableitungsregeln&lt;/li&gt;
+&lt;li&gt;Höhere Ableitungen&lt;/li&gt;
+&lt;li&gt;Extremstellen und Kurvendiskussion&lt;/li&gt;
+&lt;li&gt;Taylor-Polynom, Taylor-Reihe&lt;/li&gt;
+&lt;li&gt;Newton-Verfahren&lt;/li&gt;
+&lt;li&gt;Regel von de l`Hospital&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&#34;vektoren-matrizen-und-lineare-gleichungssysteme&#34;&gt;Vektoren, Matrizen und lineare Gleichungssysteme&lt;/h3&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Vektorrechnung im R^n&lt;/li&gt;
+&lt;li&gt;Erzeugendensystem, lineare Unabhängigkeit und Basis des R^n&lt;/li&gt;
+&lt;li&gt;Skalarprodukt&lt;/li&gt;
+&lt;li&gt;Vektorprodukt&lt;/li&gt;
+&lt;li&gt;Matrizen und ihre Rechenregeln&lt;/li&gt;
+&lt;li&gt;Lineare Gleichungssysteme und Gaußscher Algorithmus&lt;/li&gt;
+&lt;li&gt;Lineare Unabhängigkeit, Erzeugendensystem und Basis&lt;/li&gt;
+&lt;li&gt;Rang einer Matrix&lt;/li&gt;
+&lt;li&gt;Quadratische Matrizen und invertierbare Matrizen&lt;/li&gt;
+&lt;li&gt;Determinante&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Mathematik 2</title>
+      <link>https://knospe.github.io/courses/ma2/</link>
+      <pubDate>Sun, 09 Sep 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/courses/ma2/</guid>
+      <description>
+
+&lt;h1 id=&#34;inhalt&#34;&gt;Inhalt&lt;/h1&gt;
+
+&lt;h3 id=&#34;integralrechnung&#34;&gt;Integralrechnung&lt;/h3&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Riemann-Integral, Definition und Eigenschaften&lt;/li&gt;
+&lt;li&gt;Hauptsatz der Differential- und Integralrechnung&lt;/li&gt;
+&lt;li&gt;Uneigentliche Integrale&lt;/li&gt;
+&lt;li&gt;Partielle Integration&lt;/li&gt;
+&lt;li&gt;Substitutionsregel&lt;/li&gt;
+&lt;li&gt;Partialbruchzerlegung&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&#34;gewöhnliche-differentialgleichungen&#34;&gt;Gewöhnliche Differentialgleichungen&lt;/h3&gt;
+
+&lt;ul&gt;
+&lt;li&gt;DGL erster Ordnung mit trennbaren Variablen&lt;/li&gt;
+&lt;li&gt;DGL zweiter Ordnung mit konstanten Koeffizienten&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&#34;lineare-algebra&#34;&gt;Lineare Algebra&lt;/h3&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Gruppen&lt;/li&gt;
+&lt;li&gt;Körper&lt;/li&gt;
+&lt;li&gt;Vektorräume&lt;/li&gt;
+&lt;li&gt;Lineare Abbildungen und Matrizen&lt;/li&gt;
+&lt;li&gt;Lineare Unabhängigkeit, Basis, Dimension, Rang&lt;/li&gt;
+&lt;li&gt;Orthogonale Matrizen&lt;/li&gt;
+&lt;li&gt;Eigenwerte und Eigenvektoren&lt;/li&gt;
+&lt;li&gt;Koordinaten und Basiswechsel&lt;/li&gt;
+&lt;li&gt;Singulärwertzerlegung&lt;/li&gt;
+&lt;li&gt;Homogene Koordinaten&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&#34;funktionen-von-mehreren-variablen&#34;&gt;Funktionen von mehreren Variablen&lt;/h3&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Grenzwert und Stetigkeit&lt;/li&gt;
+&lt;li&gt;Partielle Ableitungen und Gradient&lt;/li&gt;
+&lt;li&gt;Jacobi-Matrix&lt;/li&gt;
+&lt;li&gt;Rotation und Divergenz&lt;/li&gt;
+&lt;li&gt;Höhere partielle Ableitungen&lt;/li&gt;
+&lt;li&gt;Extremwerte&lt;/li&gt;
+&lt;li&gt;Implizite Funktionen&lt;/li&gt;
+&lt;li&gt;Mehrdimensionale Integration&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Advanced Mathematics</title>
+      <link>https://knospe.github.io/courses/advma/</link>
+      <pubDate>Sun, 09 Sep 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/courses/advma/</guid>
+      <description>
+
+&lt;h2 id=&#34;contents&#34;&gt;Contents&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Vector Spaces&lt;br /&gt;&lt;/li&gt;
+&lt;li&gt;Scalar and Vector Functions&lt;/li&gt;
+&lt;li&gt;Differential Operators&lt;/li&gt;
+&lt;li&gt;Line Integrals&lt;/li&gt;
+&lt;li&gt;Triple Integrals&lt;/li&gt;
+&lt;li&gt;Change of Variables&lt;/li&gt;
+&lt;li&gt;Surface Integrals&lt;/li&gt;
+&lt;li&gt;Divergence Theorem&lt;/li&gt;
+&lt;li&gt;Theorem of Stokes&lt;/li&gt;
+&lt;li&gt;Maxwell Equations&lt;/li&gt;
+&lt;li&gt;Descriptive Statistics&lt;/li&gt;
+&lt;li&gt;Two-dimensional Data&lt;/li&gt;
+&lt;li&gt;Simple Lineare Regression&lt;/li&gt;
+&lt;li&gt;Multivariate Data&lt;/li&gt;
+&lt;li&gt;Probability Spaces&lt;/li&gt;
+&lt;li&gt;Random Variables&lt;/li&gt;
+&lt;li&gt;Expectation&lt;/li&gt;
+&lt;li&gt;Variance&lt;/li&gt;
+&lt;li&gt;Jointly Distributed Random Variables&lt;/li&gt;
+&lt;li&gt;Independent Random Variables&lt;/li&gt;
+&lt;li&gt;Covariance&lt;/li&gt;
+&lt;li&gt;Binomial Random Variable&lt;/li&gt;
+&lt;li&gt;Uniform Random Variable&lt;/li&gt;
+&lt;li&gt;Normal Random Variable&lt;/li&gt;
+&lt;li&gt;Chi-Square Distribution&lt;/li&gt;
+&lt;li&gt;t-Distribution&lt;/li&gt;
+&lt;li&gt;Central Limit Theorem&lt;/li&gt;
+&lt;li&gt;Sampling Statistics&lt;/li&gt;
+&lt;li&gt;Confidence Intervals&lt;/li&gt;
+&lt;li&gt;Hypothesis Testing&lt;/li&gt;
+&lt;li&gt;t-Test&lt;/li&gt;
+&lt;li&gt;Chi-Square Test for Goodness of Fit&lt;/li&gt;
+&lt;li&gt;Overview of various Tests&lt;/li&gt;
+&lt;li&gt;Multivariate Random Variables&lt;/li&gt;
+&lt;li&gt;Principal Component Analysis&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Cryptography</title>
+      <link>https://knospe.github.io/courses/cry/</link>
+      <pubDate>Sun, 09 Sep 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/courses/cry/</guid>
+      <description>
+
+&lt;p&gt;The companion book is &lt;a href=&#34;https://bookstore.ams.org/amstext-40&#34; target=&#34;_blank&#34;&gt;&lt;em&gt;A Course in Cryptography&lt;/em&gt;&lt;/a&gt;, Pure and Applied Undergraduate Texts, Volume 40, American Mathematical Society, 2019.&lt;/p&gt;
+
+&lt;h2 id=&#34;contents&#34;&gt;Contents&lt;/h2&gt;
+
+&lt;h4 id=&#34;chapters-1-12-of-the-companion-book&#34;&gt;Chapters 1-12 of the companion book&lt;/h4&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Fundamentals&lt;/li&gt;
+&lt;li&gt;Encryption Schemes and Definitions of Security&lt;/li&gt;
+&lt;li&gt;Elementary Number Theory&lt;/li&gt;
+&lt;li&gt;Algebraic Structures&lt;/li&gt;
+&lt;li&gt;Block Ciphers&lt;/li&gt;
+&lt;li&gt;Stream Ciphers&lt;/li&gt;
+&lt;li&gt;Hash Functions&lt;/li&gt;
+&lt;li&gt;Message Authentication Codes&lt;/li&gt;
+&lt;li&gt;Public-Key Encryption and the RSA Cryptosystem&lt;/li&gt;
+&lt;li&gt;Key Establishment&lt;/li&gt;
+&lt;li&gt;Digital Signatures&lt;/li&gt;
+&lt;li&gt;Elliptic Curve Cryptography&lt;/li&gt;
+&lt;li&gt;Post-quantum Cryptography&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>IT Security</title>
+      <link>https://knospe.github.io/courses/its/</link>
+      <pubDate>Sun, 09 Sep 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/courses/its/</guid>
+      <description>
+
+&lt;h2 id=&#34;contents&#34;&gt;Contents&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Introduction to Information Security: Security Objectives, Threats, Attacks and Controls&lt;/li&gt;
+&lt;li&gt;Protecting Confidentiality, Integrity and Availability&lt;/li&gt;
+&lt;li&gt;Defending Systems and Networks&lt;/li&gt;
+&lt;li&gt;Security Management and Security Standards&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

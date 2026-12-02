@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Heiko Knospe</title>
+    <link>https://knospe.github.io/</link>
+    <description>Recent content on Heiko Knospe</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    
+	    <atom:link href="https://knospe.github.io/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title></title>
+      <link>https://knospe.github.io/theses/</link>
+      <pubDate>Mon, 27 Jul 2026 13:39:51 +0200</pubDate>
+      
+      <guid>https://knospe.github.io/theses/</guid>
+      <description>
+
+&lt;h2 id=&#34;abgeschlossene-arbeiten&#34;&gt;Abgeschlossene Arbeiten&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;David Pohl: Smartcard-basierte Authentifikation mit einer Public Key Infrastruktur in einer Windows-Umgebung, Diplomarbeit 2004&lt;/li&gt;
+&lt;li&gt;Alexander Finkenbrink: Entwicklung einer sicheren AAA-Umgebung (Authentication, Autorisation, Accounting) für ein Internetportal, Masterarbeit 2005&lt;/li&gt;
+&lt;li&gt;Dimitrios Tsanaktsidis: Sicherheitsanalyse elektronischer Zahlungssysteme und Entwicklung eines Abrechnungssystems für ein Webportal, Masterarbeit 2005&lt;/li&gt;
+&lt;li&gt;Celestin Ouedraogo: Der Einsatz des Diameter-Protokolls beim IP Multimedia Subsystem (IMS), Diplomarbeit 2005&lt;/li&gt;
+&lt;li&gt;Holger Sesterhenn: Eine Interoperabilitätsstudie von OpenPGP-kompatiblen E-Mail-Anwendungen, Diplomarbeit 2005&lt;/li&gt;
+&lt;li&gt;Thomas Christian Müller: Entwicklung einer zentralen, auf LDAP basierenden Benutzerverwaltung zum Einsatz in heterogenen Systemumgebungen als Komponente von „Evidian AccessMaster“, Diplomarbeit 2005&lt;/li&gt;
+&lt;li&gt;Mohammed El Haras: Eine Java Card basierte Signaturanwendung unter Verwendung der Elliptischen-Kurven-Kryptographie , Diplomarbeit 2006&lt;/li&gt;
+&lt;li&gt;Soufiane Errichi: Analyse und Implementierung eines Korrelationsangriffs auf A5/1, Diplomarbeit 2006&lt;/li&gt;
+&lt;li&gt;Paul Slachciak: Eine Smart Card basierte Java-Anwendung zur sicheren Prüfungsadministration, Diplomarbeit 2006&lt;/li&gt;
+&lt;li&gt;Markus Buschky: Eine Analyse über den Einsatz von Secure Multimedia Cards zu sicheren Speicherung von Daten, Masterarbeit 2006&lt;/li&gt;
+&lt;li&gt;Andreas Münstermann: Eine Signaturanwendung für mobile Geräte unter Einsatz einer Smartcards als Sicherheitsmodul, Masterarbeit 2006&lt;/li&gt;
+&lt;li&gt;Murat Demir: Entwicklung und Sicherheitsanalyse eines RFID-basierten Zutrittkontrollsystems, Masterarbeit 2007&lt;/li&gt;
+&lt;li&gt;Tobias Senger: Entwicklung eines Chipkarten-Explorers mit graphischer Benutzeroberfläche unter Linux für verschiedene Kartentypen, Diplomarbeit 2007&lt;/li&gt;
+&lt;li&gt;Tobias Dreyer: Der Einsatz von mobilen Datendiensten zur Anbindung von Unternehmensstandorten, Diplomarbeit 2007&lt;/li&gt;
+&lt;li&gt;Skander Enjoumi: Drag &amp;amp; Drop Verschlüsselung mit Chipkarten, Diplomarbeit 2007&lt;/li&gt;
+&lt;li&gt;Alexander Christ: Eine Erweiterung des OpenSER SIP Servers zum Nachweis der Identität von Kommunikationspartnern, Diplomarbeit 2007&lt;/li&gt;
+&lt;li&gt;Wolfgang Kiener: Entwicklung und Optimierung eines Hochleistungs-Mediation-Device für Breitbandrouter, Masterarbeit 2007&lt;/li&gt;
+&lt;li&gt;David Pohl: Sichere Dateiverschlüsselung und Bindung an eine Computerplattform durch Einsatz eines „Trusted Platform Module“, Masterarbeit 2008&lt;/li&gt;
+&lt;li&gt;Hasnaa Zentar: Extraktion von akustischen Merkmalen und Verfahren zum Vergleich von Audiodaten, Masterarbeit 2008&lt;/li&gt;
+&lt;li&gt;Eylem Mutlu: Der IT-Sicherheitsprozess und eine prototypische Implementierung zur Einführung von Voice-over-IP, Masterarbeit 2008&lt;/li&gt;
+&lt;li&gt;Julian Strobl: Die Entwicklung einer Anwendung zur Erfassung von RFID Transpondern mit Hilfe eines Near-Field-Communication Mobiltelefons, Bachelorarbeit 2008&lt;/li&gt;
+&lt;li&gt;Eric Tonleu Defo: Eine Anwendung zur Überprüfung und Entstörung von Voice-over-IP Anschlüssen, Diplomarbeit 2008&lt;/li&gt;
+&lt;li&gt;Heiko Groß: Entwicklung einer sicheren und benutzerfreundlichen Internet-Surf-Box auf Basis eines PC-Boards, Diplomarbeit 2008&lt;/li&gt;
+&lt;li&gt;Stefan Tussing: Entwicklung eines Java-Applets zur Smart Card basierten Authentifikation, Bachelorarbeit 2009&lt;/li&gt;
+&lt;li&gt;Lutz Kirberg: Erstellung einer Sicherheitsanalyse für mobile Endgeräte auf der Basis von IT-Grundschutz zur Umsetzung in einem Behördenumfeld, Diplomarbeit 2009&lt;/li&gt;
+&lt;li&gt;Stephan Hörster: Sicherheitsanalyse für ein mittelständisches Unternehmen auf Basis des IT Grundschutzes, Diplomarbeit 2009&lt;/li&gt;
+&lt;li&gt;Jan Wittig: Eine IT-Sicherheitsanalyse bei einem Automobilhersteller auf der Grundlage des IT-Grundschutzes, Diplomarbeit 2010&lt;/li&gt;
+&lt;li&gt;Dirk Lentzen: Entwicklung und Integration eines Systems zur Abwehr von Telefon-Spam, Masterarbeit 2010&lt;/li&gt;
+&lt;li&gt;Bernhard Mainka: Extraktion von Signalisierungs- und Mediendaten aus VoIP Netzwerken, Diplomarbeit 2010&lt;/li&gt;
+&lt;li&gt;Tobias Schlottbohm: Entwicklung eines mobilen Zahlungssystems auf Basis von NFC Technologie, Bachelorarbeit 2010&lt;/li&gt;
+&lt;li&gt;Attiyeh Keshavarzi: Effiziente Implementierungen der sphärisch-harmonischen Transformation und deren Einbettung in einem WFR (Wave Field Renderer) Framework, Masterarbeit 2010&lt;/li&gt;
+&lt;li&gt;Julian Strobl: Entwicklung einer effizienten Suchmethode zur Identifikation von Sprachdaten und Integration in ein System zur Abwehr von Telefon-SPAM, Masterarbeit 2011&lt;/li&gt;
+&lt;li&gt;Taner Cosar: Vertrauensbildung in Sensornetzwerken mittels Reputation, Masterarbeit 2011&lt;/li&gt;
+&lt;li&gt;Rachman S. Marjianto: Entwicklung und Integration von signalisierungsbasierten Verfahren zum Schutz vor Telefon-SPAM, Masterarbeit 2011&lt;/li&gt;
+&lt;li&gt;René Kamlage: Stundenplangesteuerte Signalproduktion in einem netzwerkbasierten System mit verteilten Empfängern, Masterarbeit 2012&lt;/li&gt;
+&lt;li&gt;André Zingsheim: Entwicklung und Umsetzung eines Modells zur Automatisierung mehrstufiger Sicherheitsanalysen von IT-Infrastrukturen, Masterarbeit 2012&lt;/li&gt;
+&lt;li&gt;Philipp Temminghoff: Entwicklung einer Methode zur mehrdimensionalen Schadensfallprognose bei elektronischen Kraftfahrzeugkomponenten sowie Umsetzung innerhalb eines Software-Prototypen, Bachelorarbeit 2012&lt;/li&gt;
+&lt;li&gt;Manuela Mayrhofer: Technische und rechtliche Aspekte der Abwehr von Telefon-SPAM, Bachelorarbeit 2013&lt;/li&gt;
+&lt;li&gt;Christian Zenger: Evaluation of E-cash Schemes on NFC Smartphones with Applications in Public Transportation, Masterarbeit 2013&lt;/li&gt;
+&lt;li&gt;Bernhard Mainka: Extraktion und Analyse von Signalisierungs- und Mediendaten zur Abwehr von Telefon-Spam in Voice-over-IP-Netzen, Masterarbeit 2013&lt;/li&gt;
+&lt;li&gt;Florian Saager: Entwicklung einer Offline-Angriffssoftware gegen Passworthashes mit GPU-Unterstützung, Bachelorarbeit 2015&lt;/li&gt;
+&lt;li&gt;Lionel Djeukam: Security analysis and improvement of Apache OpenMeetings: Open source web conferencing system, Masterarbeit 2015&lt;/li&gt;
+&lt;li&gt;Muhammad Ihsan Haikal Sukmana: Security Analysis of TrueCrypt: On-The-Fly-Encryption Software, Masterarbeit 2015&lt;/li&gt;
+&lt;li&gt;Christian Mergelsberg: Die Entwicklung eines Messengers mit verschlüsselter Kommunikation unter Einsatz von Java Card, Bachelorarbeit 2016&lt;/li&gt;
+&lt;li&gt;Thomas Becker: End-to-End encrypted voice communication based on smart cards, Masterarbeit 2016&lt;/li&gt;
+&lt;li&gt;Alexander Santana Losada: Konzeption und Implementierung eines mobilen Zugangs- und Kontrollsystems für webbasierte Steuerungen unter besonderer Betrachtung sicherheitsrelevanter Aspekte, Masterarbeit 2017&lt;/li&gt;
+&lt;li&gt;Nicole Porath: Analyse und Optimierung der Filesystemverschlüsselung mit Ext4, Masterarbeit 2017&lt;/li&gt;
+&lt;li&gt;Kai Oberbeckmann: Secure Remote Updates for Electronic Components, Masterarbeit 2017&lt;/li&gt;
+&lt;li&gt;Lina Zarzour: Cyber Security Maturity Assessment Model of an Information Security Threat Management Framework, Masterarbeit 2018&lt;/li&gt;
+&lt;li&gt;Kathrin Heinemann: Sicherheits-, Stabilitäts- und Performanzanalyse der E-Learning Plattform Moodle mit Realisierung eines Prototyps auf LAMP-Basis, Bachelorarbeit 2018&lt;/li&gt;
+&lt;li&gt;Abdul Wahab: Authentication and Authorization of Data within the IoT Ecosystem, Masterarbeit 2018&lt;/li&gt;
+&lt;li&gt;Savneet Singh Saini: Evaluation of BACnet Vulnerabilities and Development of Security Controls, Masterarbeit 2018&lt;/li&gt;
+&lt;li&gt;Hussain Khambaty: Analysis and Implementation of DNSSEC with IPv4 and IPv6, Masterarbeit 2018&lt;/li&gt;
+&lt;li&gt;Karen Marilu Lopez Cevallos: Evaluation of Protection and Mitigation Strategies against Distributed Denial of Service Attacks in Virtualized or Cloud-based Environments, Masterarbeit 2019&lt;/li&gt;
+&lt;li&gt;Yvonne Maria Schmitz: Security evaluation of OBD-II dongles, development of a connected car honeypot and analysis of the attack data, Masterarbeit 2020&lt;/li&gt;
+&lt;li&gt;Alfred Debashish Bhowmick Papan: System Design, Analysis and Implementation of an Anti-Theft Alarm System of a Car, Masterarbeit 2020&lt;/li&gt;
+&lt;li&gt;Mamoona Aslam: Analysis and Development of a Security Solution for VANET using Blockchain Technology in a simulated environment, Masterarbeit 2020&lt;/li&gt;
+&lt;li&gt;Arowoiya Omoniyi Emmanuel: Analysis, Design and Implementation of a secure publish-subscribe Messaging System using Attribute-based Encryption, Masterarbeit 2020&lt;/li&gt;
+&lt;li&gt;Timo Lucas: Untersuchung der Netzwerksicherheit von Siemens-Steuerungen in der chemischen Industrie, Masterarbeit 2021&lt;/li&gt;
+&lt;li&gt;Julio Ibanez: Classification of Home Network Devices with Machine Learning from Network Traffic Flows, Masterarbeit 2022&lt;/li&gt;
+&lt;li&gt;Lars Borggrewe: Implementierung und Evaluierung von CRYSTALS-Kyber auf einem 8-Bit AVR Mikrokontroller, Masterarbeit 2023&lt;/li&gt;
+&lt;li&gt;Nico Werner Keller: Evaluation und exemplarische Integration von Fuzzing zur Identifizierung von Sicherheitslücken im JVM Umfeld, Bachelorarbeit 2023&lt;/li&gt;
+&lt;li&gt;Carina Sonnberger: Eine Untersuchung und Implementierung des Hash-basierten Signaturverfahrens XMSS, Bachelorarbeit 2023&lt;/li&gt;
+&lt;li&gt;Bastian Schetter: Der Einsatz sicherer Subsysteme in Mobilgeräten als Authentifizierungsfaktor im Unternehmenskontext, Masterarbeit 2024&lt;/li&gt;
+&lt;li&gt;Merle Meyer: Hybrid Post-quantum Signatures and X.509 Certificates using the CRYSTALS-Dilithium Algorithm, Masterarbeit 2024&lt;/li&gt;
+&lt;li&gt;Lars Christian Nickel: Entwicklung einer Webanwendung zur Public-Key Verschlüsselung von Dateien mit JavaScript, Bachelorarbeit 2025&lt;/li&gt;
+&lt;li&gt;Kasimir Timmers: Entwicklung eines Verfahrens zur automatisierten Generierung und Dokumentation von Datenmanagementsoftware unter Berücksichtigung einschlägiger IT-Standards, Bachelorarbeit 2025&lt;/li&gt;
+&lt;li&gt;Juan Carlos Rosales Cortes: Design and Deployment of a Headless Client for the Matrix Authentication Service, Masterarbeit 2026&lt;/li&gt;
+&lt;li&gt;Vethun Kuganathan: Implementation, Evaluation and TLS 1.3 Integration of a Post-Quantum and Hybrid Key Establishment using CRYSTALS-Kyber on an ESP32, Masterarbeit 2026&lt;/li&gt;
+&lt;li&gt;Carina Sonnberger: Tuning the hash-based signature schemes SPHINCS+ - Compressed, re-encoded, and pruned, Masterarbeit 2026&lt;/li&gt;
+&lt;li&gt;Jens Welsch: Lattice-Based Zero-Knowledge Proofs and their Implementation on ARM Processors, Masterarbeit 2026&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Posts</title>
+      <link>https://knospe.github.io/post/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://knospe.github.io/pub/</link>
+      <pubDate>Mon, 16 Nov 2026 13:39:51 +0200</pubDate>
+      
+      <guid>https://knospe.github.io/pub/</guid>
+      <description>
+
+&lt;h2 id=&#34;publications&#34;&gt;Publications&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Knospe, H., Shen, J., van Peski, R. (2026). &lt;A HREF=&#34;https://arxiv.org/pdf/2611.17706&#34; TARGET=&#34;_blank&#34;&gt;Refined random matrix conjectures for zeros of p-adic L-functions&lt;/A&gt;, ArXiv e-prints 2611.17706. &lt;a href=&#34;https://arxiv.org/abs/2611.17706&#34; target=&#34;_blank&#34;&gt;https://arxiv.org/abs/2611.17706&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Knospe, H. (2026). &lt;A HREF=&#34;https://link.springer.com/article/10.1007/s40993-026-00762-x&#34; TARGET=&#34;_blank&#34;&gt;Special values of p-adic L-functions and Iwasawa lambda-invariants of Dirichlet characters&lt;/A&gt;. Res. number theory 12, 76.&lt;/li&gt;
+&lt;li&gt;Knospe, H., D&amp;#261;browski, A. (2025). &lt;A HREF=&#34;https://arxiv.org/pdf/2508.02607.pdf&#34; TARGET=&#34;_blank&#34;&gt;On a multiplicative non-Hecke twist of motivic L-functions&lt;/A&gt;, ArXiv e-prints 2508.02607. &lt;a href=&#34;https://arxiv.org/abs/2508.02607&#34; target=&#34;_blank&#34;&gt;https://arxiv.org/abs/2508.02607&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Delbourgo, D., Knospe, H. (2023). &lt;A HREF=&#34;https://doi.org/10.1090/mcom/3823&#34; TARGET=&#34;_blank&#34;&gt;On Iwasawa lambda-invariants for abelian number fields and random matrix heuristics&lt;/A&gt;, Math. Comp. 92 (2023), 1817-1836. &lt;a href=&#34;https://doi.org/10.1090/mcom/3823&#34; target=&#34;_blank&#34;&gt;https://doi.org/10.1090/mcom/3823&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Knospe, H., Washington, L.C. (2021). &lt;A HREF=&#34;http://link.springer.com/article/10.1007/s12188-021-00244-0&#34; TARGET=&#34;_blank&#34;&gt;Dirichlet series expansions of p-adic L-functions&lt;/A&gt;, Abh. Math. Semin. Univ. Hambg. 91 (2021), p. 325-334. &lt;a href=&#34;https://doi.org/10.1007/s12188-021-00244-0&#34; target=&#34;_blank&#34;&gt;https://doi.org/10.1007/s12188-021-00244-0&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Knospe, H. (2020). &lt;A HREF=&#34;https://arxiv.org/pdf/2012.15271.pdf&#34; TARGET=&#34;_blank&#34;&gt;A note on regularized Bernoulli distributions and p-adic Dirichlet expansions&lt;/A&gt;, ArXiv e-prints 2012.15271.&lt;/li&gt;
+&lt;li&gt;Knospe, H. (2019). &lt;a href=&#34;https://bookstore.ams.org/amstext-40&#34; target=&#34;_blank&#34;&gt;A Course in Cryptography&lt;/a&gt;. Pure and Applied Undergraduate Texts 40, American Mathematical Society.&lt;/li&gt;
+&lt;li&gt;Bach, V., Knospe, H., Körner, H., Krüger, U., Langlotz, H. (2018). Mindestanforderungen am Übergang Schule/ Hochschule. Der Mathematikunterricht, Jahrgang 64, Heft 5, S. 16-23.&lt;/li&gt;
+&lt;li&gt;Knospe, H. (2016). &lt;A HREF=&#34;https://arxiv.org/pdf/1612.09108.pdf&#34; TARGET=&#34;_blank&#34;&gt;Nonstandard Measure Spaces with Values in non-Archimedean Fields&lt;/A&gt;, ArXiv e-prints 1612.09108.&lt;/li&gt;
+&lt;li&gt;Knospe, H., Serpé, C. (2015). &lt;A HREF=&#34;http://arxiv.org/pdf/1509.06203v1&#34; TARGET=&#34;_blank&#34;&gt;Nonstandard Dedekind Rings&lt;/A&gt;, ArXiv e-prints 1509.06203.&lt;/li&gt;
+&lt;li&gt;Knospe, H. (2015). Eine Analyse des AES Algorithmus mit dem Computeralgebrasystem Sage, Proceedings zum 12. Workshop Mathematik in ingenieurwissenschaftlichen Studiengängen, Hamburg, Wismarer Frege-Reihe Heft 02/2015.&lt;/li&gt;
+&lt;li&gt;Knospe, H. (2013). Zahlentheorie und Kryptographie mit dem Computeralgebrasystem Sage, Proceedings zum 11. Workshop Mathematik in ingenieurwissenschaftlichen Studiengängen, Bochum, Wismarer Frege-Reihe Heft 03/2013.&lt;/li&gt;
+&lt;li&gt;Knospe, H. (2013). Privacy-enhanced Perceptual Hashing of Audio Data&lt;/A&gt;, SECRYPT 2013, 10th International Conference on Security and Cryptography, Reykjavik 2013.&lt;/li&gt;
+&lt;li&gt;Grutzek, G., Strobl, J., Mainka, B., Kurth, F., Pörschmann, C., Knospe, H., (2012). Perceptual Hashing for the Identification of Telephone Speech&lt;/A&gt;, 10. ITG Symposium Speech Communication, Braunschweig 2012, In: ITG Fachbericht 236: Sprachkommunikation, VDE Verlag.&lt;/li&gt;
+&lt;li&gt;Knospe, H. (2012).  Zehn Jahre Eingangstest Mathematik an Fachhochschulen in Nordrhein-Westfalen&lt;/A&gt;, Proceedings zum 10. Workshop Mathematik in ingenieurwissenschaftlichen Studiengängen, Hochschule Ruhr-West, Mülheim an der Ruhr, S. 19-24.&lt;/li&gt;
+&lt;li&gt;Strobl, J., Mainka, B., Grutzek, G., Knospe, H. (2012). &lt;A HREF=&#34;http://ieeexplore.ieee.org/xpl/articleDetails.jsp?tp=&amp;arnumber=6363654&#34; TARGET=&#34;_blank&#34;&gt;An Efficient Search
+Method for the Content-Based Identification of Telephone-SPAM&lt;/A&gt;, IEEE International
+Communications Conference (ICC) 2012, Ottawa, Kanada, S. 2656-2660.&lt;/li&gt;
+&lt;li&gt;Knospe, H. (2011). 50 Jahre
+Nichtstandard-Analysis&lt;/A&gt;. Mitteilungen der Deutschen Mathematiker
+Vereinigung 19 / 2011, S. 204-206.&lt;/li&gt;
+&lt;li&gt;Knospe, H. (2011). Der Eingangstest Mathematik an Fachhochschulen in Nordrhein-Westfalen von
+2002 bis 2010, Proceedings des 9. Workshops Mathematik für
+ingenieurwissenschaftliche Studiengänge, Wismarer Frege-Reihe, Heft
+02/2011, S. 8-13.&lt;/li&gt;
+&lt;li&gt;Lentzen, D., Grutzek, G., Knospe, H., Pörschmann, C. (2011). &lt;A HREF=&#34;http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5963108&#34; TARGET=&#34;_blank&#34;&gt;Content-based
+Detection and Prevention of Spam over IP Telephony&lt;/A&gt; - System
+Design, Prototype and First Results, IEEE International
+Communications Conference (ICC) 2011, Kyoto, Japan.&lt;/li&gt;
+&lt;li&gt;Strobl, J., Kurth, F., Grutzek, G., Knospe, H. (2011). Effiziente
+Identifikation von Telefon-Spam, In: Fortschritte der Akustik –
+DAGA 2011, DEGA e.V., Düsseldorf, S. 251-252.&lt;/li&gt;
+&lt;li&gt;Grutzek, G., Pörschmann, C., Knospe, H. (2010). Vergleich spektraler Merkmale
+zur Identifikation von Telefon SPAM, In: Fortschritte der Akustik –
+DAGA 2010, DEGA e.V., Oldenburg, S.243-244.&lt;/li&gt;
+&lt;li&gt;Knospe, H., Lemke-Rust, K. (2010). Towards Secure and Privacy-Enhanced RFID Systems.
+In: RFID Systems : Research Trends and Challenges&lt;/A&gt;, Bolic, M. et al.
+(editors), John Wiley &amp;amp; Sons 2010, Sussex, UK, pp. 417-446.&lt;/li&gt;
+&lt;li&gt;Pörschmann, C., Knospe, H. (2009), Spectral Analysis of Audio Signals for the
+Identification of Spam Over IP Telephony, In: Proceedings of the
+NAG/DAGA 2009, DEGA e.V., Oldenburg, pp. 1027-1029.&lt;/li&gt;
+&lt;li&gt;Knospe, H., Pörschmann, C. (2009). Ein neues Verfahren zur Identifikation und
+Abwehr von Telefon-SPAM, XXI. Deutsch-Polnisches Seminar, Köln 2009.&lt;/li&gt;
+&lt;li&gt;Knospe, H. (2008), Der Mathematik-Eingangstest an Fachhochschulen in Nordrhein-Westfalen,
+Proceedings des 6. Workshops Mathematik für Ingenieure, Wismarer
+Frege-Reihe, Heft 03/2008, S. 6-11.&lt;/li&gt;
+&lt;li&gt;Pörschmann, C., Knospe, H. (2008). Analysis of Spectral Parameters of Audio
+Signals for the Identification of Spam Over IP Telephony, The Fifth
+Conference on Email and Anti-Spam – CEAS 2008, Mountain View.&lt;/li&gt;
+&lt;li&gt;Pörschmann, C., Knospe, H. (2008). Analyse spektraler Parameter des Audiosignals
+zur Identifikation und Abwehr von Telefon-SPAM, Sicherheit 2008,
+Lecture Notes in Informatics, Proceedings Sicherheit 2008,
+Gesellschaft für Informatik, Volume P-128, S. 551-555.&lt;/li&gt;
+&lt;li&gt;Buschky, M., Glowacz, C., Hanke, L., Klingler, A., Knospe, H., Wambach, G. (2006). Sicherheit
+durch Kryptochip-Speicherkarten&lt;/A&gt;, BSI Forum, kes – Zeitschrift
+für Informations-Sicherheit, S. 62-64, 05/2006.&lt;/li&gt;
+&lt;li&gt;Knospe, H. (2006). Smart Card Technology
+and Linux Integration&lt;/A&gt;, Linux-Kongress 2006, Tagungsband S. 121-132.&lt;/li&gt;
+&lt;li&gt;Knospe, H., Wambach, G. (2006). Security
+Modules for Mobile and Automotive Applications&lt;/A&gt;, XVIII.
+Deutsch-Polnisches Wissenschaftliches Seminar, Warschau, 2006.&lt;/li&gt;
+&lt;li&gt;Knospe, H. (2005). On
+Further Development of Authentication, Authorisation and Accounting
+in Next Generation Networks, XVII. Deutsch-Polnisches
+Wissenschaftliches Seminar, Wissenschaftliche Berichte der
+Fachhochschule Köln 2/ 05, S. 8-16.&lt;/li&gt;
+&lt;li&gt;Knospe, H., Pohl, H. (2004) RFID
+Security&lt;/A&gt;, Information Security Technical Report 09/04, Elsevier,
+S. 39-50, 2004.&lt;/li&gt;
+&lt;li&gt;Huber, K., Knospe, H. (2004). 2-D
+Signal Representation, Interpolation and a New Approach to
+Compression&lt;/A&gt;, Int. J. Electron. Commun. (AEÜ) 58, S. 225-228, 2004.&lt;/li&gt;
+&lt;li&gt;Schwiderski-Grosche, S., Knospe, H. (2004). Public key based network access,
+In: C. J. Mitchell (editor), Security for Mobility, IEE Press, S. 171-189, 2004.&lt;/li&gt;
+&lt;li&gt;Knospe, H.,  Schwiderski-Grosche, S. (2004). Secure mobile commerce, In: C. J.
+Mitchell (editor), Security for Mobility, IEE Press, S. 325-346, 2004.&lt;/li&gt;
+&lt;li&gt;Kadel, G., Busch, D., Knospe, H. (2003). Sichere WLAN-Netze für
+Campus-Anwendungen und für öffentliche Hotspots, In: J.v. Knop, W.
+Haverkamp, E. Jessen (Hrsg.), Security, E-Learning, E-Services, 17.
+DFN-Arbeitstagung über Kommunikationsnetze, Düsseldorf, Lecture
+Notes in Informatics, S. 183-193, 2003.&lt;/li&gt;
+&lt;li&gt;Schwiderski-Grosche, S., Knospe, H. (2002). Secure Mobile Commerce, In: C.
+Mitchell (editor), Special issue of the IEE Electronics and
+Communication Engineering Journal on Security for Mobility, Volume 14
+Number 5, S. 228-238.&lt;/li&gt;
+&lt;li&gt;Knospe, H., Schwiderski-Grosche, S. (2002). Future Mobile Networks: Ad-hoc
+Access based on Online Payment with Smartcards, 13th IEEE
+International Symposium on Personal, Indoor and Mobile Radio
+Communications (PIMRC 2002), S. 197-200.&lt;/li&gt;
+&lt;li&gt;Knospe, H., Schwiderski-Grosche, S. (2002). Online Payment for Access to
+Heterogeneous Mobile Networks, IST Mobile &amp;amp; Wireless
+Telecommunications Summit 2002, Thessaloniki, Greece, S. 748-752.&lt;/li&gt;
+&lt;li&gt;Knospe,  H. (1995). &lt;A HREF=&#34;https://link.springer.com/article/10.1007/BF02570472&#34; TARGET=&#34;_blank&#34;&gt;Iwasawa-theory
+of abelian varieties at primes of non-ordinary reduction&lt;/A&gt;,
+manuscripta math. 87, S. 225-258, 1995.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Projects</title>
+      <link>https://knospe.github.io/project/</link>
+      <pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/project/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Recent &amp; Upcoming Talks</title>
+      <link>https://knospe.github.io/talk0/</link>
+      <pubDate>Tue, 13 Sep 2022 12:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/talk0/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Datenschutzerklärung</title>
+      <link>https://knospe.github.io/privacy/</link>
+      <pubDate>Mon, 28 May 2018 00:00:00 +0100</pubDate>
+      
+      <guid>https://knospe.github.io/privacy/</guid>
+      <description>
+
+&lt;p&gt;Als Körperschaft des öffentlichen Rechts beachtet die TH Köln die gesetzlichen Bestimmungen des Datenschutzes. Sie unterliegt maßgeblich dem Anwendungsbereich des Datenschutzgesetzes  Nordrhein-Westfalen (DSG NRW), dem Bundesdatenschutzgesetz (BDSG) und der Datenschutzgrundverordnung (DSGVO). Um die Zielsetzung der Lernplattform und seine Funktionen umzusetzen, werden personenbezogene Daten zum Zwecke der Kursorganisation und Kurskommunikation gespeichert. Darum gelten auch für diese Lernplattform die einschlägigen datenschutzrechtlichen Regelungen. In keinem Fall werden Daten, die über diese Website entstehen, verkauft, an Dritte übertragen oder anderweitig ohne Rechtsgrundlage genutzt.&lt;/p&gt;
+
+&lt;p&gt;Personenbezogene Daten, die auf diesen Webseiten verarbeitet werden, werden nur zweckgebunden verarbeitet und solange gespeichert, wie sie für die jeweilige Vorgangsbearbeitung bzw. damit zusammenhängende Zwecke benötigt werden. Anschließend werden sie gelöscht. Abweichungen davon basieren auf einer gesetzlichen Grundlage oder besonderen Nutzungsbedingungen.&lt;/p&gt;
+
+&lt;h3 id=&#34;datenschutzinformationen-für-benutzerinnen-und-benutzer-dieser-webseite&#34;&gt;Datenschutzinformationen für Benutzerinnen und Benutzer dieser Webseite&lt;/h3&gt;
+
+&lt;p&gt;Die folgenden Informationen sollen einen Überblick über die Verarbeitung von personenbezogenen Daten durch uns und Ihre Rechte bezüglich des Datenschutzes geben.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;&lt;em&gt;Wer ist für die Datenverarbeitung verantwortlich und an wen können Sie sich wenden?&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;Datenverantwortlich ist die TH Köln, Prof. Dr. Heiko Knospe, Fakultät für Informations-, Medien- und Elektrotechnik, Institut für Nachrichtentechnik, Betzdorfer Str. 2, 50679 Köln.&lt;/p&gt;&lt;/li&gt;
+
+&lt;li&gt;&lt;p&gt;&lt;em&gt;Welche Daten werden erhoben?&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;Wenn Sie unsere Webseiten besuchen, speichern unsere Webserver temporär jeden Zugriff in einer Protokolldatei.&lt;/p&gt;&lt;/li&gt;
+
+&lt;li&gt;&lt;p&gt;&lt;em&gt;Wer hat Zugriff auf die Daten?&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;Innerhalb der TH Köln, Fakultät für Informations-, Medien- und Elektrotechnik erhalten die  Administratoren/innen Zugriff auf Daten, die sie zur Erfüllung ihrer Aufgaben benötigen. Die Administratoren/innen sind Mitarbeiter/innen der TH Köln.&lt;/p&gt;&lt;/li&gt;
+
+&lt;li&gt;&lt;p&gt;&lt;em&gt;Werden Daten an Dritte oder in Drittländer übermittelt?&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;Es werden keine Daten an Personen oder Einrichtungen außerhalb der TH Köln übermittelt. Davon unberührt sind gesetzliche Vorschriften. Es werden keine Daten in Drittländer übertragen.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link></link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid></guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Courses</title>
+      <link>https://knospe.github.io/courses/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/courses/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

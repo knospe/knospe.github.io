@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on Heiko Knospe</title>
+    <link>https://knospe.github.io/post/</link>
+    <description>Recent content in Posts on Heiko Knospe</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    
+	    <atom:link href="https://knospe.github.io/post/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Preprint on Ideal Lattices, Ideal Class Groups and Parameter Choices for Ring-LWE</title>
+      <link>https://knospe.github.io/post/rlwe2/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/rlwe2/</guid>
+      <description>&lt;p&gt;The Ring Learning with Errors (RLWE) problem is widely believed to be computationally hard and underpins many modern lattice-based cryptographic  constructions. Its hardness is supported by a quantum worst-case to average-case reduction from the approximate Shortest Vector Problem (SVP) on ideal lattices to average-case instances of RLWE, established by Lyubashevsky, Peikert, and Regev.&lt;/p&gt;
+
+&lt;p&gt;In this work we study the influence of the algebraic structure of cyclotomic fields $K$ on the hardness of Ideal-SVP. We investigate how the ideal class group of cyclotomic fields influences the algorithms that find mildly short vectors in ideal lattices, following the approaches of Cramer, Ducas, Wesolowski (CDW), and Pellet-Mary, Hanrot, Stehlé (PHS).  Using the analytic class number formula, Iwasawa theory and Cohen-Lenstra-type heuristics, we analyse the size, the prime factors and the structure of class groups: the real class numbers $h^+(K)$ suggest slow polynomial growth,  while the relative class numbers $h^-(K)$ grow faster than exponentially in the degree.&lt;/p&gt;
+
+&lt;p&gt;We examine standard power-of-two parameters, where $h^+(K)=1$ is known or conjectured, and discuss prime cyclotomic fields, some with non-trivial $h^+(K)$, as candidate alternative parameter rings. We present concrete parameters and discuss efficiency tradeoffs.  We make no claim of improved security: such fields may only increase the cost of known class-group-based algorithms for approximate Ideal-SVP.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Preprint on refined random matrix conjectures for zeros of p-adic L-functions</title>
+      <link>https://knospe.github.io/post/randommatrix/</link>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/randommatrix/</guid>
+      <description>&lt;p&gt;The paper gives the statistics and refined random matrix conjectures for zeros of Iwasawa power series associated to quadratic Dirichlet characters. The preprint &lt;a href=&#34;https://arxiv.org/abs/2611.17706&#34; target=&#34;_blank&#34;&gt;is available here&lt;/a&gt;. The code and the data &lt;a href=&#34;https://github.com/knospe/iwasawa-power-series&#34; target=&#34;_blank&#34;&gt;is available here&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Paper on special values of p-adic L-functions and Iwasawa λ-invariants of Dirichlet characters</title>
+      <link>https://knospe.github.io/post/lambda3/</link>
+      <pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/lambda3/</guid>
+      <description>&lt;p&gt;The paper includes new and easily computable criteria to distinguish between the cases λ=0, λ=1, λ=2 and λ≥3. In particular, I look at the case where the p-adic L-function and the Iwasawa power series have a trivial (exceptional) zero. The open access article &lt;a href=&#34;https://link.springer.com/article/10.1007/s40993-026-00762-x&#34; target=&#34;_blank&#34;&gt;is available here&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Seminar Talk on Ring-LWE, Ideal Lattices and Class Numbers</title>
+      <link>https://knospe.github.io/post/rlwe/</link>
+      <pubDate>Mon, 10 Nov 2025 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/rlwe/</guid>
+      <description>&lt;p&gt;The Ring Learning with Errors (RLWE) problem is widely believed to be computationally hard and underpins many modern cryptographic constructions. Its security is supported by a reduction from worst-case problems on ideal lattices to average-case instances of RLWE.&lt;/p&gt;
+
+&lt;p&gt;We introduce ideal lattices arising from cyclotomic fields and explain the RLWE problem. We then explore methods to find mildly short vectors in ideal lattices, emphasizing the role of the plus and the minus class groups. We consider the growth of class numbers and Iwasawa $\lambda$-invariants. Then we discuss different parameter choices for RLWE that can influence the hardness of the underlying approximate shortest vector problem.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Preprint on multiplicative non-Hecke twists of motivic L-functions and Euler products</title>
+      <link>https://knospe.github.io/post/euler/</link>
+      <pubDate>Mon, 04 Aug 2025 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/euler/</guid>
+      <description>&lt;p&gt;We investigate the twisting of motivic $L$-functions
+by a family of multiplicative characters $\psi$, defined on prime ideals $\mathfrak{p}$ via $\psi(p)=\alpha^{N(\mathfrak{p})}$ for a fixed $\alpha \in \mathbb{C}$. One can extend
+ $\psi$ to a continuous non-Hecke character on the idele group of a number field.  For $|\alpha|&amp;lt;1$, the resulting $\psi$-twisted $L$-function  has interesting  analytic properties: an enhanced half-plane of absolute convergence, preservation of the Euler product structure, and
+ meromorphic continuation to the complex plane. We give applications to
+  Dirichlet $L$-functions and $L$-functions associated to modular forms. Furthermore, we show that $\psi$-twisting allows the construction of convergent $p$-adic Dirichlet series and $p$-adic Euler products. &lt;a href=&#34;https://arxiv.org/abs/2508.02607&#34; target=&#34;_blank&#34;&gt;The preprint is available here&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Erhebliche Mathematikdefizite bei Studienanfängern</title>
+      <link>https://knospe.github.io/aktuelles.html</link>
+      <pubDate>Tue, 20 May 2025 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/aktuelles.html</guid>
+      <description>
+
+&lt;h2 id=&#34;ergebnisse-einer-15-jahres-studie-an-fachhochschulen-in-nrw&#34;&gt;Ergebnisse einer 15-Jahres Studie an Fachhochschulen in NRW&lt;/h2&gt;
+
+&lt;h4 id=&#34;die-untersuchung-ist-abgeschlossen-der-eingangstest-ist-jetzt-als-online-test-hier-verfügbar-https-knospe-github-io-eingangstest-html&#34;&gt;Die Untersuchung ist abgeschlossen. Der Eingangstest ist jetzt als &lt;a href=&#34;https://knospe.github.io/eingangstest.html&#34; target=&#34;_blank&#34;&gt;Online-Test hier verfügbar&lt;/a&gt;.&lt;/h4&gt;
+
+&lt;p&gt;&lt;br&gt;&lt;/p&gt;
+
+&lt;p&gt;Die Mehrzahl der Studienanfänger in den ingenieurwissenschaftlichen Fächern besitzt unzureichende Mathematik-Kenntnisse. Nach einer langjährigen Studie (2002-2016) an Fachhochschulen in NRW mit insgesamt über 40.000 Teilnehmern erreichen die Studienanfänger im Mittel nur 3,4 von 10 Punkten bei einem Eingangstest. Nur 16 % der Studentinnen und Studenten erzielen mindestens 6 von 10 Punkten.&lt;/p&gt;
+
+
+
+
+
+
+
+&lt;figure&gt;
+
+  &lt;a data-fancybox=&#34;&#34; href=&#34;allpkt.png&#34; &gt;
+
+&lt;img src=&#34;allpkt.png&#34; &gt;
+&lt;/a&gt;
+
+&lt;/figure&gt;
+
+
+&lt;p&gt;Im Rahmen der Studie werden seit 2002 jährlich einige Tausend Tests mit Studienanfängern in den Ingenieursfächern und Informatik an 15 Fachhochschulen in NRW durchgeführt. Die Aufgaben sollen die Fähigkeit überprüfen, mit Variablen, Termen, Gleichungen, Funktionen und Graphiken umzugehen und einfache mathematische Probleme zu lösen: Lösen von Gleichungen, Termumformungen, Wurzel- und Potenzrechnung, Logarithmen, einfache lineare Gleichungssysteme, Graphen von Funktionen und elementare Geometrie.
+Die Aufgabenstellungen blieben während der Laufzeit der Studie unverändert um die Ergebnisse der einzelnen Jahre vergleichen zu können. Die Resultate sind &amp;ndash; auf niedrigem Niveau – relativ stabil und besitzen eine fallende Tendenz (im Mittel 4 von 10 Punkten im Jahr 2002 bis zu 3,1 Punkten beim Test 2016). Die Ergebnisse zeigen nur geringe Unterschiede zwischen den Kursen in NRW (Standardabweichung der Kursmittelwerte ungefähr 1 Punkt).&lt;/p&gt;
+
+
+
+
+
+
+
+&lt;figure&gt;
+
+  &lt;a data-fancybox=&#34;&#34; href=&#34;allmean.png&#34; &gt;
+
+&lt;img src=&#34;allmean.png&#34; &gt;
+&lt;/a&gt;
+
+&lt;/figure&gt;
+
+
+&lt;p&gt;Die Abiturienten mit Grundkurs Mathematik erzielen dabei kaum bessere Ergebnisse als ihre Kommilitonen mit Fachhochschulreife. Lediglich ein Leistungskurs Mathematik führt zu etwas besseren Ergebnissen beim Test; allerdings erreicht inzwischen auch diese Gruppe enttäuschend schwache Punktzahlen (im Mittel weniger als 4 Punkte).&lt;/p&gt;
+
+
+
+
+
+
+
+&lt;figure&gt;
+
+  &lt;a data-fancybox=&#34;&#34; href=&#34;lkgkfhmean.png&#34; &gt;
+
+&lt;img src=&#34;lkgkfhmean.png&#34; &gt;
+&lt;/a&gt;
+
+&lt;/figure&gt;
+
+
+&lt;p&gt;&amp;ldquo;Die Ergebnisse entsprechen den Erfahrungen vieler Kolleginnen und Kollegen in den Mathematik-Lehrveranstaltungen der letzten Jahre&amp;rdquo;, so Prof. Dr. Heiko Knospe von der TH Köln. &amp;ldquo;Nur eine Minderheit bringt hinreichende Voraussetzungen für den Hochschulstoff mit, während eine größere Gruppe mangelnde Vorkenntnisse besitzt&amp;rdquo;. An nahezu allen Hochschulen versucht man das fehlende Vorwissen durch Vorkurse, Brückenkurse (wie &lt;a href=&#34;https://ombplus.de&#34; target=&#34;_blank&#34;&gt;OMB+&lt;/a&gt;) und zusätzliche Tutorien auszugleichen. Allerdings fehlt manchem Studierenden zunächst die Motivation für diese freiwilligen Angebote. Die Brisanz ihrer schwachen Mathe-Kenntnisse wird ihnen häufig erst nach den ersten Prüfungen klar. Hinzu kommt, dass viele Fächer im Ingenieur- oder Informatik-Studium mathematische Methoden und Verfahren verwenden und entsprechende Kenntnisse voraussetzen.&lt;/p&gt;
+
+&lt;p&gt;Die Gründe für die Mathe-Schwäche werden seit einiger Zeit kontrovers diskutiert. Der „kompetenzorientierte“ Mathematik-Unterricht des letzten Jahrzehnts legt weniger Wert auf solide inhaltliche Kenntnisse, Fertigkeiten und Wissen und beschäftigt sich mehr mit (angeblich) alltagsnahen Anwendungen. Dabei bleibt die notwendige Abstraktion auf der Strecke und der mathematische Kern dieser Anwendungen ist häufig bescheiden. Außerdem wurden die Inhalte stark ausgedünnt und die Zeit zur gründlichen Einübung reduziert.
+Die Mathe-Probleme sind ein wichtiges Hindernis auf dem Weg zu einem erfolgreichen Studienabschluss in den technischen Fächern. &amp;ldquo;Wir stellen im Hochschulbereich die Defizite fest und unterstützen die Studierenden im Rahmen unserer Möglichkeiten. Ich sehe die Schulen aber in der Verantwortung und wünsche mir z.B. eine gezielte Wiederholung grundlegender mathematischer Methoden in der Oberstufe&amp;rdquo;.&lt;/p&gt;
+
+&lt;p&gt;Eine wesentliche Reduktion des Stoffs oder eine Absenkung des Niveaus kommt nicht in Frage, so Prof. Knospe. &amp;ldquo;Wir passen den Mathe-Stoff an die aktuellen Anforderungen der Bachelor- und Masterstudiengänge an und orientieren uns an anderen Hochschulen im nationalen und internationalen Umfeld. Insgesamt gibt es in der Informatik und den Ingenieurwissenschaften weiter einen großen Bedarf an Mathematik-Inhalten&amp;rdquo;.
+„Die Hochschulen werden über verpflichtende Eingangstests und Vorsemester nachdenken. Insgesamt tragen die fehlenden Vorkenntnisse zu einer hohen Zahl an Studienabbrüchen und zur Verlängerung der Studienzeiten bei.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Preprint on special values of p-adic L-functions and Iwasawa λ-invariants of Dirichlet characters</title>
+      <link>https://knospe.github.io/post/lambda2/</link>
+      <pubDate>Fri, 12 Jan 2024 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/lambda2/</guid>
+      <description>&lt;p&gt;I wrote an article on special values of p-adic L-functions and Iwasawa lambda-invariants of Dirichlet characters. The paper includes new and easily computable criteria to distinguish between the cases λ=0, λ=1, λ=2 and λ≥3. In particular, I look at the case where the p-adic L-function and the Iwasawa power series have a trivial (exceptional) zero. The preprint &lt;a href=&#34;https://arxiv.org/abs/2401.06100&#34; target=&#34;_blank&#34;&gt;is available here&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Paper on Iwasawa lambda-invariants for abelian number fields</title>
+      <link>https://knospe.github.io/post/lambda/</link>
+      <pubDate>Thu, 20 Apr 2023 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/lambda/</guid>
+      <description>&lt;p&gt;We study the Iwasawa $\lambda$-invariants of Dirichlet characters $\chi$ of any order and generalize a prediction of Ellenberg, Jain and Venkatesh using random matrix heuristics. We vary $\chi$ where both the order of $\chi$ and the prime $p$ are fixed, and vary $p$ for a fixed character $\chi$. Furthermore, we study the proportion of $\chi$-regular and $F$-regular primes, where $F$ is a totally real abelian number field. We provide numerical evidence for our predictions and tabulate the values of the $\lambda$-invariant for every character of conductor $&amp;lt; 1000$ and odd primes of small size. The paper is published in the AMS journal Mathematics of Computation. The preprint &lt;a href=&#34;https://arxiv.org/abs/2207.06287&#34; target=&#34;_blank&#34;&gt;is available here&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Top 10 position for TH Köln Team</title>
+      <link>https://knospe.github.io/post/telekom/</link>
+      <pubDate>Wed, 08 Sep 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/telekom/</guid>
+      <description>&lt;p&gt;Our contribution &lt;em&gt;Leveraging DNS and Machine Learning to protect Home Networks&lt;/em&gt; made it into the Top 10 of the international Telekom Challenge competetion.&lt;/p&gt;
+
+&lt;p&gt;DNS (Domain Name Service) is an essential Internet service and DNS also offers excellent opportunities as a security tool. We protect home networks by analyzing the DNS traffic using machine learning techniques. Our approach is to train a classifier to distinguish between clean domains names and malware domains and to go beyond static blacklists. We integrate the classifier into widely used DNS software (unbound), which can run on the CPE router. Subsequently, the traffic to domains that are classified as malicious is blocked.&lt;/p&gt;
+
+&lt;p&gt;Our TH Köln team members are students, research assistants and professors:
+Niklas Bärk,
+Jan Bollenbacher,
+Florian Heinrich,
+Heiko Knospe,
+Léon Lenzen,
+Marcel Möhn,
+David Morady,
+Beate Rhein.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Paper on Dirichlet Series Expansions of p-adic L-Functions</title>
+      <link>https://knospe.github.io/post/dirichlet/</link>
+      <pubDate>Thu, 04 Feb 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/dirichlet/</guid>
+      <description>&lt;p&gt;We study $p$-adic $L$-functions $L_p(s,\chi)$ for Dirichlet characters $\chi$.&lt;/p&gt;
+
+&lt;p&gt;We show that $L_p(s,\chi)$ has a Dirichlet series expansion for each regularization parameter $c$ that is prime to $p$ and the conductor of $\chi$.
+The expansion is proved by transforming a known formula for $p$-adic $L$-functions and by controlling the limiting behavior.
+A finite number of Euler factors can be factored off  in a natural manner from the $p$-adic Dirchlet series.
+We also provide an alternative proof of the expansion using $p$-adic measures and give an explicit formula for the values of the regularized Bernoulli distribution.
+The result is particularly simple for $c=2$, where we obtain a Dirichlet series expansion that is similar to the complex case.&lt;/p&gt;
+
+&lt;p&gt;The paper is published in the journal &lt;em&gt;Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg&lt;/em&gt;. The paper &lt;a href=&#34;http://link.springer.com/article/10.1007/s12188-021-00244-0&#34; target=&#34;_blank&#34;&gt;is available here&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Sicherheit und Fairness von Online-Prüfungen</title>
+      <link>https://knospe.github.io/post/online-exams/</link>
+      <pubDate>Thu, 28 Jan 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/online-exams/</guid>
+      <description>&lt;p&gt;Online-Prüfungen sind die Achillesferse des Lehrbetriebs unter Pandemiebedingungen. Die aktuellen e-Learning Systeme sind kaum geeignet, faire und sichere Prüfungen zu gewährleisten. Neben technischen Problemen wie Netzwerkstörungen, hoher Last auf Prüfungsservern und unzuverlässiger Software sind vor allem die allzu einfachen Täuschungsmöglichkeiten kritisch.  Die Feststellung der Identität über die Anmeldung zu Prüfungssystemen ist unzureichend, denn diese Daten können weitergegeben werden. Eine Video-Identifikation ist aufwändig und auch nur dann halbwegs sicher, wenn die Kamera während der kompletten Prüfung angeschaltet bleibt und die Bilder permanent überwacht werden.  Wegen des hohen Aufwands und der ungeklärten Datenschutz-Fragen wird auf die Videoüberwachung häufig ganz oder teilweise verzichtet. Online-Proctoring Software, die den Rechner des Prüflings überwacht, hat sich an den meisten Hochschulen nicht durchsetzen können.&lt;/p&gt;
+
+&lt;p&gt;Bei Online-Prüfungen muss daher in vielen Fällen davon ausgegangen werden, dass die Teilnehmer das Internet und elektronische Unterlagen nutzen und untereinander oder mit Dritten kommunizieren können. Der Nachweis dieser Täuschungen ist schwierig und manchem Prüfer ist das Spektrum der technischen Möglichkeiten womöglich gar nicht bekannt. Aus gutem Grund sind bei den meisten Prüfungen keine oder nur wenige Hilfsmittel und keine gegenseitige Kommunikation erlaubt. Online-Prüfungen müssen unter diesen Bedingungen deshalb anders konzipiert werden, beispielsweise als Open-Book Ausarbeitungen mit personalisierten Aufgaben. Dies ist (insbesondere in den Grundlagenfächern) in vielen Fällen aber gar nicht möglich oder nicht sinnvoll.&lt;/p&gt;
+
+&lt;p&gt;Die technischen Anforderungen und die Möglichkeit von Störungen während einer Online-Prüfung erzeugen bei den Studierenden zusätzliche Unsicherheit und Druck. Die einfachen Täuschungsmöglichkeiten werden auch das Verhalten derjenigen beeinflussen, die an sich ehrlich bleiben wollen, aber sich dann im Nachteil sehen. Hier darf man nicht naiv sein: die Prüfungen in manchen Fächern verlangen eine wochenlange Vorbereitung und die Chance, sich ohne allzu großes Risiko einen Vorteil zu verschaffen, wird auch genutzt werden. Die Folgen für die Integrität, Vergleichbarkeit und Reputation von Prüfungen und Abschlüssen sind offensichtlich.&lt;/p&gt;
+
+&lt;p&gt;Sind Online-Prüfungen während der Pandemie alternativlos? Während eines Lockdowns wird man die Risiken sicher sorgfältig abwägen müssen. Verschiebungen von Präsenzklausuren um einige Wochen oder Monate können eine Option sein. Mündliche Online-Prüfungen mit laufender Sprach- und Video-Kommunikation zwischen Prüfer und Prüfling sind weniger riskant als schriftliche oder elektronische Prüfungen, die zu Hause unter unsicheren Rahmenbedingungen ablaufen.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Preprint on Measures and p-adic L-Functions</title>
+      <link>https://knospe.github.io/post/preprint/</link>
+      <pubDate>Wed, 30 Dec 2020 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/preprint/</guid>
+      <description>&lt;p&gt;We consider Bernoulli distributions and their regularizations, which are measures on the $p$-adic integers $\mathbb{Z}_p$. It is well known that their Mellin transform can be used to define
+$p$-adic $L$-functions. We show that for $p&amp;gt;2$ one of the regularized Bernoulli distributions is particularly simple and equal to a measure on $\mathbb{Z}_p$ that takes the values $\pm \frac{1}{2}$ on clopen balls. We apply this to $p$-adic $L$-functions for Dirichlet characters of $p$-power conductor and obtain Dirichlet series expansions similar to the complex case. Such expansions were studied by D. Delbourgo, and this contribution provides an approach via $p$-adic measures.&lt;/p&gt;
+
+&lt;p&gt;The preprint &lt;a href=&#34;https://arxiv.org/abs/2012.15271&#34; target=&#34;_blank&#34;&gt;is available here&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>A Course in Cryptography</title>
+      <link>https://knospe.github.io/post/cryptobook/</link>
+      <pubDate>Thu, 10 Oct 2019 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/cryptobook/</guid>
+      <description>
+
+&lt;h2 id=&#34;a-course-in-cryptography&#34;&gt;A Course in Cryptography&lt;/h2&gt;
+
+&lt;p&gt;Mein neues Lehrbuch über Kryptographie ist jetzt bei AMS (American Mathematical Society) erschienen.&lt;/p&gt;
+
+&lt;p&gt;Eine Übersicht über den Inhalt und ein Preview von zwei Kapiteln &lt;a href=&#34;https://bookstore.ams.org/amstext-40&#34; target=&#34;_blank&#34;&gt;ist hier verfügbar&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;Bonus: &lt;a href=&#34;AMSTEXT-40-Flyer.pdf&#34; target=&#34;_blank&#34;&gt;mit diesem Flyer&lt;/a&gt; erhält man 20% Rabatt auf das Buch!&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>The p-adic integers and their topology</title>
+      <link>https://knospe.github.io/p-adic/</link>
+      <pubDate>Sat, 20 Apr 2019 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/p-adic/</guid>
+      <description>
+
+&lt;p&gt;The $p$-adic integers $\mathbb{Z}_p = \varprojlim \mathbb{Z}/p^n\mathbb{Z} $ are a compact, totally disconnected Hausdorff space, i.e., a Stone space. The figures show the clopen (closed and open) subsets $a+p^n \mathbb{Z}_p$ for $p=3, 5, 7$ and $n=1,2,3,\dots$&lt;/p&gt;
+
+&lt;hr /&gt;
+
+&lt;h3 id=&#34;p-3&#34;&gt;$p=3$ :&lt;/h3&gt;
+
+&lt;p&gt;&lt;img src=&#34;circles3h1.png&#34; alt=&#34;Z/3&#34; /&gt;
+&lt;img src=&#34;circles3h2.png&#34; alt=&#34;Z/9&#34; /&gt;
+ &lt;img src=&#34;circles3h3.png&#34; alt=&#34;z/27&#34; /&gt;
+ &lt;img src=&#34;circles3h4.png&#34; alt=&#34;z/81&#34; /&gt;
+ &lt;img src=&#34;circles3h5.png&#34; alt=&#34;z/243&#34; /&gt;&lt;/p&gt;
+
+&lt;hr /&gt;
+
+&lt;h3 id=&#34;p-5&#34;&gt;$p=5$ :&lt;/h3&gt;
+
+&lt;p&gt;&lt;img src=&#34;circles5h1.png&#34; alt=&#34;Z/5&#34; /&gt;
+&lt;img src=&#34;circles5h2.png&#34; alt=&#34;Z/25&#34; /&gt;
+&lt;img src=&#34;circles5h3.png&#34; alt=&#34;z/125&#34; /&gt;&lt;/p&gt;
+
+&lt;hr /&gt;
+
+&lt;h3 id=&#34;p-7&#34;&gt;$p=7$ :&lt;/h3&gt;
+
+&lt;p&gt;&lt;img src=&#34;circles7h1.png&#34; alt=&#34;Z/7&#34; /&gt;
+&lt;img src=&#34;circles7h2.png&#34; alt=&#34;Z/49&#34; /&gt;
+&lt;img src=&#34;circles7h3.png&#34; alt=&#34;z/343&#34; /&gt;&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

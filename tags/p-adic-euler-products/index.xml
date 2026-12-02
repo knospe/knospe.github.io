@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>p-adic Euler Products on Heiko Knospe</title>
+    <link>https://knospe.github.io/tags/p-adic-euler-products/</link>
+    <description>Recent content in p-adic Euler Products on Heiko Knospe</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 04 Aug 2025 00:00:00 +0000</lastBuildDate>
+    
+	    <atom:link href="https://knospe.github.io/tags/p-adic-euler-products/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Preprint on multiplicative non-Hecke twists of motivic L-functions and Euler products</title>
+      <link>https://knospe.github.io/post/euler/</link>
+      <pubDate>Mon, 04 Aug 2025 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/euler/</guid>
+      <description>&lt;p&gt;We investigate the twisting of motivic $L$-functions
+by a family of multiplicative characters $\psi$, defined on prime ideals $\mathfrak{p}$ via $\psi(p)=\alpha^{N(\mathfrak{p})}$ for a fixed $\alpha \in \mathbb{C}$. One can extend
+ $\psi$ to a continuous non-Hecke character on the idele group of a number field.  For $|\alpha|&amp;lt;1$, the resulting $\psi$-twisted $L$-function  has interesting  analytic properties: an enhanced half-plane of absolute convergence, preservation of the Euler product structure, and
+ meromorphic continuation to the complex plane. We give applications to
+  Dirichlet $L$-functions and $L$-functions associated to modular forms. Furthermore, we show that $\psi$-twisting allows the construction of convergent $p$-adic Dirichlet series and $p$-adic Euler products. &lt;a href=&#34;https://arxiv.org/abs/2508.02607&#34; target=&#34;_blank&#34;&gt;The preprint is available here&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

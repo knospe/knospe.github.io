@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Authors on Heiko Knospe</title>
+    <link>https://knospe.github.io/authors/</link>
+    <description>Recent content in Authors on Heiko Knospe</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    
+	    <atom:link href="https://knospe.github.io/authors/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title></title>
+      <link>https://knospe.github.io/authors/admin/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/authors/admin/</guid>
+      <description>&lt;p&gt;Heiko Knospe hat Mathematik studiert und wurde an der Universität Münster über Iwasawa Theorie promoviert, ein Thema aus dem Bereich Zahlentheorie und Arithmetische Geometrie. Anschließend war er im Konzern Deutsche Telekom tätig, zuletzt als Experte für Kryptologie und Sicherheitslösungen. Seit 2003 ist er Professor für Mathematik am Institute of Computer and Communication Technology der Technischen Hochschule Köln. Seine Arbeitsschwerpunkte sind Algebra, Zahlentheorie und zahlentheoretische Verfahren in der Kryptographie. Seine Forschung beschäftigt sich mit p-adischen L-Funktionen, Iwasawa Potenzreihen von Dirichlet-Charakteren, p-adischen Dirichletentwicklungen und p-adischen Eulerprodukten. Außerdem interessiert er sich für Parameter von Ring-LWE und Idealklassengruppen.&lt;/p&gt;
+
+&lt;p&gt;Heiko Knospe studied mathematics and received a PhD from the University of Münster with a thesis on Iwasawa theory, a topic in number theory and arithmetic geometry. He then worked for the Deutsche Telekom Group, latterly as an expert in cryptology and security solutions. Since 2003, he has been a Professor of Mathematics at the Institute of Computer and Communication Technology at TH Köln. His work focuses on algebra, number theory and number-theoretical methods in cryptography. In his research, he is investigating p-adic L-functions, Iwasawa power series associated to Dirichlet characters, p-adic Dirichlet expansions and p-adic Euler products. He is also interested in parameter of Ring-LWE and ideal class groups.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

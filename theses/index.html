@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en-us">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="generator" content="Source Themes Academic 4.4.0">
+
+  
+
+  
+  
+  
+  
+  
+    
+    
+    
+  
+  
+
+  <meta name="author" content="Heiko Knospe">
+
+  
+  
+  
+    
+  
+  <meta name="description" content="Abgeschlossene Arbeiten  David Pohl: Smartcard-basierte Authentifikation mit einer Public Key Infrastruktur in einer Windows-Umgebung, Diplomarbeit 2004 Alexander Finkenbrink: Entwicklung einer sicheren AAA-Umgebung (Authentication, Autorisation, Accounting) für ein Internetportal, Masterarbeit 2005 Dimitrios Tsanaktsidis: Sicherheitsanalyse elektronischer Zahlungssysteme und Entwicklung eines Abrechnungssystems für ein Webportal, Masterarbeit 2005 Celestin Ouedraogo: Der Einsatz des Diameter-Protokolls beim IP Multimedia Subsystem (IMS), Diplomarbeit 2005 Holger Sesterhenn: Eine Interoperabilitätsstudie von OpenPGP-kompatiblen E-Mail-Anwendungen, Diplomarbeit 2005 Thomas Christian Müller: Entwicklung einer zentralen, auf LDAP basierenden Benutzerverwaltung zum Einsatz in heterogenen Systemumgebungen als Komponente von „Evidian AccessMaster“, Diplomarbeit 2005 Mohammed El Haras: Eine Java Card basierte Signaturanwendung unter Verwendung der Elliptischen-Kurven-Kryptographie , Diplomarbeit 2006 Soufiane Errichi: Analyse und Implementierung eines Korrelationsangriffs auf A5/1, Diplomarbeit 2006 Paul Slachciak: Eine Smart Card basierte Java-Anwendung zur sicheren Prüfungsadministration, Diplomarbeit 2006 Markus Buschky: Eine Analyse über den Einsatz von Secure Multimedia Cards zu sicheren Speicherung von Daten, Masterarbeit 2006 Andreas Münstermann: Eine Signaturanwendung für mobile Geräte unter Einsatz einer Smartcards als Sicherheitsmodul, Masterarbeit 2006 Murat Demir: Entwicklung und Sicherheitsanalyse eines RFID-basierten Zutrittkontrollsystems, Masterarbeit 2007 Tobias Senger: Entwicklung eines Chipkarten-Explorers mit graphischer Benutzeroberfläche unter Linux für verschiedene Kartentypen, Diplomarbeit 2007 Tobias Dreyer: Der Einsatz von mobilen Datendiensten zur Anbindung von Unternehmensstandorten, Diplomarbeit 2007 Skander Enjoumi: Drag &amp; Drop Verschlüsselung mit Chipkarten, Diplomarbeit 2007 Alexander Christ: Eine Erweiterung des OpenSER SIP Servers zum Nachweis der Identität von Kommunikationspartnern, Diplomarbeit 2007 Wolfgang Kiener: Entwicklung und Optimierung eines Hochleistungs-Mediation-Device für Breitbandrouter, Masterarbeit 2007 David Pohl: Sichere Dateiverschlüsselung und Bindung an eine Computerplattform durch Einsatz eines „Trusted Platform Module“, Masterarbeit 2008 Hasnaa Zentar: Extraktion von akustischen Merkmalen und Verfahren zum Vergleich von Audiodaten, Masterarbeit 2008 Eylem Mutlu: Der IT-Sicherheitsprozess und eine prototypische Implementierung zur Einführung von Voice-over-IP, Masterarbeit 2008 Julian Strobl: Die Entwicklung einer Anwendung zur Erfassung von RFID Transpondern mit Hilfe eines Near-Field-Communication Mobiltelefons, Bachelorarbeit 2008 Eric Tonleu Defo: Eine Anwendung zur Überprüfung und Entstörung von Voice-over-IP Anschlüssen, Diplomarbeit 2008 Heiko Groß: Entwicklung einer sicheren und benutzerfreundlichen Internet-Surf-Box auf Basis eines PC-Boards, Diplomarbeit 2008 Stefan Tussing: Entwicklung eines Java-Applets zur Smart Card basierten Authentifikation, Bachelorarbeit 2009 Lutz Kirberg: Erstellung einer Sicherheitsanalyse für mobile Endgeräte auf der Basis von IT-Grundschutz zur Umsetzung in einem Behördenumfeld, Diplomarbeit 2009 Stephan Hörster: Sicherheitsanalyse für ein mittelständisches Unternehmen auf Basis des IT Grundschutzes, Diplomarbeit 2009 Jan Wittig: Eine IT-Sicherheitsanalyse bei einem Automobilhersteller auf der Grundlage des IT-Grundschutzes, Diplomarbeit 2010 Dirk Lentzen: Entwicklung und Integration eines Systems zur Abwehr von Telefon-Spam, Masterarbeit 2010 Bernhard Mainka: Extraktion von Signalisierungs- und Mediendaten aus VoIP Netzwerken, Diplomarbeit 2010 Tobias Schlottbohm: Entwicklung eines mobilen Zahlungssystems auf Basis von NFC Technologie, Bachelorarbeit 2010 Attiyeh Keshavarzi: Effiziente Implementierungen der sphärisch-harmonischen Transformation und deren Einbettung in einem WFR (Wave Field Renderer) Framework, Masterarbeit 2010 Julian Strobl: Entwicklung einer effizienten Suchmethode zur Identifikation von Sprachdaten und Integration in ein System zur Abwehr von Telefon-SPAM, Masterarbeit 2011 Taner Cosar: Vertrauensbildung in Sensornetzwerken mittels Reputation, Masterarbeit 2011 Rachman S.">
+
+  
+  <link rel="alternate" hreflang="en-us" href="https://knospe.github.io/theses/">
+
+  
+
+
+  
+
+  
+  
+  
+  <meta name="theme-color" content="#3f51b5">
+  
+
+  
+  
+  
+  
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.0/css/all.css" integrity="sha384-aOkxzJ5uQz7WBObEZcHvV5JvRW3TUc2rNPA7pe3AwnsUohiw1Vj2Rgx2KSOkF5+h" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.2.5/jquery.fancybox.min.css" integrity="sha256-ygkqlh3CYSUri3LhQxzdcm0n1EQvH2Y+U5S2idbLtxs=" crossorigin="anonymous">
+
+    
+    
+    
+      
+    
+    
+      
+      
+        
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/styles/github.min.css" crossorigin="anonymous" title="hl-light">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/styles/dracula.min.css" crossorigin="anonymous" title="hl-dark" disabled>
+        
+      
+    
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.2.0/leaflet.css" integrity="sha512-M2wvCLH6DSRazYeZRIm1JnYyh22purTM+FDB5CsyxtQJYeKq83arPe5wgbNmcFXGqiSH2XR8dT/fJISVA1r/zQ==" crossorigin="anonymous">
+    
+
+    
+
+  
+
+  
+  
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:400,700|Roboto:400,400italic,700|Roboto+Mono&display=swap">
+  
+
+  
+  
+  
+  <link rel="stylesheet" href="/css/academic.min.0048c0cde5b19476bda61a1524b12b84.css">
+
+  
+
+  
+  
+  
+
+  
+
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="icon" type="image/png" href="/img/icon.png">
+  <link rel="apple-touch-icon" type="image/png" href="/img/icon-192.png">
+
+  <link rel="canonical" href="https://knospe.github.io/theses/">
+
+  
+  
+  
+  
+    
+    
+  
+  <meta property="twitter:card" content="summary">
+  
+  <meta property="twitter:site" content="@knospe">
+  <meta property="twitter:creator" content="@knospe">
+  
+  <meta property="og:site_name" content="Heiko Knospe">
+  <meta property="og:url" content="https://knospe.github.io/theses/">
+  <meta property="og:title" content=" | Heiko Knospe">
+  <meta property="og:description" content="Abgeschlossene Arbeiten  David Pohl: Smartcard-basierte Authentifikation mit einer Public Key Infrastruktur in einer Windows-Umgebung, Diplomarbeit 2004 Alexander Finkenbrink: Entwicklung einer sicheren AAA-Umgebung (Authentication, Autorisation, Accounting) für ein Internetportal, Masterarbeit 2005 Dimitrios Tsanaktsidis: Sicherheitsanalyse elektronischer Zahlungssysteme und Entwicklung eines Abrechnungssystems für ein Webportal, Masterarbeit 2005 Celestin Ouedraogo: Der Einsatz des Diameter-Protokolls beim IP Multimedia Subsystem (IMS), Diplomarbeit 2005 Holger Sesterhenn: Eine Interoperabilitätsstudie von OpenPGP-kompatiblen E-Mail-Anwendungen, Diplomarbeit 2005 Thomas Christian Müller: Entwicklung einer zentralen, auf LDAP basierenden Benutzerverwaltung zum Einsatz in heterogenen Systemumgebungen als Komponente von „Evidian AccessMaster“, Diplomarbeit 2005 Mohammed El Haras: Eine Java Card basierte Signaturanwendung unter Verwendung der Elliptischen-Kurven-Kryptographie , Diplomarbeit 2006 Soufiane Errichi: Analyse und Implementierung eines Korrelationsangriffs auf A5/1, Diplomarbeit 2006 Paul Slachciak: Eine Smart Card basierte Java-Anwendung zur sicheren Prüfungsadministration, Diplomarbeit 2006 Markus Buschky: Eine Analyse über den Einsatz von Secure Multimedia Cards zu sicheren Speicherung von Daten, Masterarbeit 2006 Andreas Münstermann: Eine Signaturanwendung für mobile Geräte unter Einsatz einer Smartcards als Sicherheitsmodul, Masterarbeit 2006 Murat Demir: Entwicklung und Sicherheitsanalyse eines RFID-basierten Zutrittkontrollsystems, Masterarbeit 2007 Tobias Senger: Entwicklung eines Chipkarten-Explorers mit graphischer Benutzeroberfläche unter Linux für verschiedene Kartentypen, Diplomarbeit 2007 Tobias Dreyer: Der Einsatz von mobilen Datendiensten zur Anbindung von Unternehmensstandorten, Diplomarbeit 2007 Skander Enjoumi: Drag &amp; Drop Verschlüsselung mit Chipkarten, Diplomarbeit 2007 Alexander Christ: Eine Erweiterung des OpenSER SIP Servers zum Nachweis der Identität von Kommunikationspartnern, Diplomarbeit 2007 Wolfgang Kiener: Entwicklung und Optimierung eines Hochleistungs-Mediation-Device für Breitbandrouter, Masterarbeit 2007 David Pohl: Sichere Dateiverschlüsselung und Bindung an eine Computerplattform durch Einsatz eines „Trusted Platform Module“, Masterarbeit 2008 Hasnaa Zentar: Extraktion von akustischen Merkmalen und Verfahren zum Vergleich von Audiodaten, Masterarbeit 2008 Eylem Mutlu: Der IT-Sicherheitsprozess und eine prototypische Implementierung zur Einführung von Voice-over-IP, Masterarbeit 2008 Julian Strobl: Die Entwicklung einer Anwendung zur Erfassung von RFID Transpondern mit Hilfe eines Near-Field-Communication Mobiltelefons, Bachelorarbeit 2008 Eric Tonleu Defo: Eine Anwendung zur Überprüfung und Entstörung von Voice-over-IP Anschlüssen, Diplomarbeit 2008 Heiko Groß: Entwicklung einer sicheren und benutzerfreundlichen Internet-Surf-Box auf Basis eines PC-Boards, Diplomarbeit 2008 Stefan Tussing: Entwicklung eines Java-Applets zur Smart Card basierten Authentifikation, Bachelorarbeit 2009 Lutz Kirberg: Erstellung einer Sicherheitsanalyse für mobile Endgeräte auf der Basis von IT-Grundschutz zur Umsetzung in einem Behördenumfeld, Diplomarbeit 2009 Stephan Hörster: Sicherheitsanalyse für ein mittelständisches Unternehmen auf Basis des IT Grundschutzes, Diplomarbeit 2009 Jan Wittig: Eine IT-Sicherheitsanalyse bei einem Automobilhersteller auf der Grundlage des IT-Grundschutzes, Diplomarbeit 2010 Dirk Lentzen: Entwicklung und Integration eines Systems zur Abwehr von Telefon-Spam, Masterarbeit 2010 Bernhard Mainka: Extraktion von Signalisierungs- und Mediendaten aus VoIP Netzwerken, Diplomarbeit 2010 Tobias Schlottbohm: Entwicklung eines mobilen Zahlungssystems auf Basis von NFC Technologie, Bachelorarbeit 2010 Attiyeh Keshavarzi: Effiziente Implementierungen der sphärisch-harmonischen Transformation und deren Einbettung in einem WFR (Wave Field Renderer) Framework, Masterarbeit 2010 Julian Strobl: Entwicklung einer effizienten Suchmethode zur Identifikation von Sprachdaten und Integration in ein System zur Abwehr von Telefon-SPAM, Masterarbeit 2011 Taner Cosar: Vertrauensbildung in Sensornetzwerken mittels Reputation, Masterarbeit 2011 Rachman S."><meta property="og:image" content="https://knospe.github.io/img/icon-192.png">
+  <meta property="twitter:image" content="https://knospe.github.io/img/icon-192.png"><meta property="og:locale" content="en-us">
+  
+  <meta property="article:published_time" content="2026-07-27T13:39:51&#43;02:00">
+  
+  <meta property="article:modified_time" content="2026-07-27T13:39:51&#43;02:00">
+  
+
+  
+
+
+  
+
+
+
+
+
+  <title> | Heiko Knospe</title>
+
+</head>
+
+<body id="top" data-spy="scroll" data-offset="70" data-target="#TableOfContents" >
+
+  <aside class="search-results" id="search">
+  <div class="container">
+    <section class="search-header">
+
+      <div class="row no-gutters justify-content-between mb-3">
+        <div class="col-6">
+          <h1>Search</h1>
+        </div>
+        <div class="col-6 col-search-close">
+          <a class="js-search" href="#"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div id="search-box">
+        
+        <input name="q" id="search-query" placeholder="Search..." autocapitalize="off"
+        autocomplete="off" autocorrect="off" spellcheck="false" type="search">
+        
+      </div>
+
+    </section>
+    <section class="section-search-results">
+
+      <div id="search-hits">
+        
+      </div>
+
+    </section>
+  </div>
+</aside>
+
+
+  
+<nav class="navbar navbar-light fixed-top navbar-expand-lg py-0 compensate-for-scrollbar" id="navbar-main">
+  <div class="container">
+
+    
+      <a class="navbar-brand" href="/">Heiko Knospe</a>
+      
+      <button type="button" class="navbar-toggler" data-toggle="collapse"
+              data-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span><i class="fas fa-bars"></i></span>
+      </button>
+      
+
+    
+    <div class="collapse navbar-collapse" id="navbar">
+
+      
+      
+      <ul class="navbar-nav mr-auto">
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#about"><span>Home</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#posts"><span>Posts</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#projects"><span>Projects</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/courses/"><span>Courses</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+
+        <li class="nav-item">
+          <a class="nav-link  active" href="/theses/"><span>Theses</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+
+        
+        
+        
+        
+        
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/pub/"><span>Publications</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#contact"><span>Contact</span></a>
+        </li>
+
+        
+        
+
+      
+      </ul>
+      <ul class="navbar-nav ml-auto">
+      
+
+        
+
+        
+        <li class="nav-item">
+          <a class="nav-link js-search" href="#"><i class="fas fa-search" aria-hidden="true"></i></a>
+        </li>
+        
+
+        
+
+        
+        <li class="nav-item">
+          <a class="nav-link js-dark-toggle" href="#"><i class="fas fa-moon" aria-hidden="true"></i></a>
+        </li>
+        
+
+      </ul>
+
+    </div>
+  </div>
+</nav>
+
+
+  <article class="article" itemscope itemtype="http://schema.org/Article">
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  
+  
+  
+<div class="article-container pt-3">
+  <h1 itemprop="name"></h1>
+
+  
+
+  
+    
+
+
+
+<meta content="2026-07-27 13:39:51 &#43;0200 CEST" itemprop="datePublished">
+<meta content="2026-07-27 13:39:51 &#43;0200 CEST" itemprop="dateModified">
+
+<div class="article-metadata">
+
+  
+  
+
+  
+
+  
+
+  
+
+  
+  
+  
+
+  
+  
+
+  
+    
+
+  
+
+</div>
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+</div>
+
+
+
+  <div class="article-container">
+
+    <div class="article-style" itemprop="articleBody">
+      
+
+<h2 id="abgeschlossene-arbeiten">Abgeschlossene Arbeiten</h2>
+
+<ul>
+<li>David Pohl: Smartcard-basierte Authentifikation mit einer Public Key Infrastruktur in einer Windows-Umgebung, Diplomarbeit 2004</li>
+<li>Alexander Finkenbrink: Entwicklung einer sicheren AAA-Umgebung (Authentication, Autorisation, Accounting) für ein Internetportal, Masterarbeit 2005</li>
+<li>Dimitrios Tsanaktsidis: Sicherheitsanalyse elektronischer Zahlungssysteme und Entwicklung eines Abrechnungssystems für ein Webportal, Masterarbeit 2005</li>
+<li>Celestin Ouedraogo: Der Einsatz des Diameter-Protokolls beim IP Multimedia Subsystem (IMS), Diplomarbeit 2005</li>
+<li>Holger Sesterhenn: Eine Interoperabilitätsstudie von OpenPGP-kompatiblen E-Mail-Anwendungen, Diplomarbeit 2005</li>
+<li>Thomas Christian Müller: Entwicklung einer zentralen, auf LDAP basierenden Benutzerverwaltung zum Einsatz in heterogenen Systemumgebungen als Komponente von „Evidian AccessMaster“, Diplomarbeit 2005</li>
+<li>Mohammed El Haras: Eine Java Card basierte Signaturanwendung unter Verwendung der Elliptischen-Kurven-Kryptographie , Diplomarbeit 2006</li>
+<li>Soufiane Errichi: Analyse und Implementierung eines Korrelationsangriffs auf A5/1, Diplomarbeit 2006</li>
+<li>Paul Slachciak: Eine Smart Card basierte Java-Anwendung zur sicheren Prüfungsadministration, Diplomarbeit 2006</li>
+<li>Markus Buschky: Eine Analyse über den Einsatz von Secure Multimedia Cards zu sicheren Speicherung von Daten, Masterarbeit 2006</li>
+<li>Andreas Münstermann: Eine Signaturanwendung für mobile Geräte unter Einsatz einer Smartcards als Sicherheitsmodul, Masterarbeit 2006</li>
+<li>Murat Demir: Entwicklung und Sicherheitsanalyse eines RFID-basierten Zutrittkontrollsystems, Masterarbeit 2007</li>
+<li>Tobias Senger: Entwicklung eines Chipkarten-Explorers mit graphischer Benutzeroberfläche unter Linux für verschiedene Kartentypen, Diplomarbeit 2007</li>
+<li>Tobias Dreyer: Der Einsatz von mobilen Datendiensten zur Anbindung von Unternehmensstandorten, Diplomarbeit 2007</li>
+<li>Skander Enjoumi: Drag &amp; Drop Verschlüsselung mit Chipkarten, Diplomarbeit 2007</li>
+<li>Alexander Christ: Eine Erweiterung des OpenSER SIP Servers zum Nachweis der Identität von Kommunikationspartnern, Diplomarbeit 2007</li>
+<li>Wolfgang Kiener: Entwicklung und Optimierung eines Hochleistungs-Mediation-Device für Breitbandrouter, Masterarbeit 2007</li>
+<li>David Pohl: Sichere Dateiverschlüsselung und Bindung an eine Computerplattform durch Einsatz eines „Trusted Platform Module“, Masterarbeit 2008</li>
+<li>Hasnaa Zentar: Extraktion von akustischen Merkmalen und Verfahren zum Vergleich von Audiodaten, Masterarbeit 2008</li>
+<li>Eylem Mutlu: Der IT-Sicherheitsprozess und eine prototypische Implementierung zur Einführung von Voice-over-IP, Masterarbeit 2008</li>
+<li>Julian Strobl: Die Entwicklung einer Anwendung zur Erfassung von RFID Transpondern mit Hilfe eines Near-Field-Communication Mobiltelefons, Bachelorarbeit 2008</li>
+<li>Eric Tonleu Defo: Eine Anwendung zur Überprüfung und Entstörung von Voice-over-IP Anschlüssen, Diplomarbeit 2008</li>
+<li>Heiko Groß: Entwicklung einer sicheren und benutzerfreundlichen Internet-Surf-Box auf Basis eines PC-Boards, Diplomarbeit 2008</li>
+<li>Stefan Tussing: Entwicklung eines Java-Applets zur Smart Card basierten Authentifikation, Bachelorarbeit 2009</li>
+<li>Lutz Kirberg: Erstellung einer Sicherheitsanalyse für mobile Endgeräte auf der Basis von IT-Grundschutz zur Umsetzung in einem Behördenumfeld, Diplomarbeit 2009</li>
+<li>Stephan Hörster: Sicherheitsanalyse für ein mittelständisches Unternehmen auf Basis des IT Grundschutzes, Diplomarbeit 2009</li>
+<li>Jan Wittig: Eine IT-Sicherheitsanalyse bei einem Automobilhersteller auf der Grundlage des IT-Grundschutzes, Diplomarbeit 2010</li>
+<li>Dirk Lentzen: Entwicklung und Integration eines Systems zur Abwehr von Telefon-Spam, Masterarbeit 2010</li>
+<li>Bernhard Mainka: Extraktion von Signalisierungs- und Mediendaten aus VoIP Netzwerken, Diplomarbeit 2010</li>
+<li>Tobias Schlottbohm: Entwicklung eines mobilen Zahlungssystems auf Basis von NFC Technologie, Bachelorarbeit 2010</li>
+<li>Attiyeh Keshavarzi: Effiziente Implementierungen der sphärisch-harmonischen Transformation und deren Einbettung in einem WFR (Wave Field Renderer) Framework, Masterarbeit 2010</li>
+<li>Julian Strobl: Entwicklung einer effizienten Suchmethode zur Identifikation von Sprachdaten und Integration in ein System zur Abwehr von Telefon-SPAM, Masterarbeit 2011</li>
+<li>Taner Cosar: Vertrauensbildung in Sensornetzwerken mittels Reputation, Masterarbeit 2011</li>
+<li>Rachman S. Marjianto: Entwicklung und Integration von signalisierungsbasierten Verfahren zum Schutz vor Telefon-SPAM, Masterarbeit 2011</li>
+<li>René Kamlage: Stundenplangesteuerte Signalproduktion in einem netzwerkbasierten System mit verteilten Empfängern, Masterarbeit 2012</li>
+<li>André Zingsheim: Entwicklung und Umsetzung eines Modells zur Automatisierung mehrstufiger Sicherheitsanalysen von IT-Infrastrukturen, Masterarbeit 2012</li>
+<li>Philipp Temminghoff: Entwicklung einer Methode zur mehrdimensionalen Schadensfallprognose bei elektronischen Kraftfahrzeugkomponenten sowie Umsetzung innerhalb eines Software-Prototypen, Bachelorarbeit 2012</li>
+<li>Manuela Mayrhofer: Technische und rechtliche Aspekte der Abwehr von Telefon-SPAM, Bachelorarbeit 2013</li>
+<li>Christian Zenger: Evaluation of E-cash Schemes on NFC Smartphones with Applications in Public Transportation, Masterarbeit 2013</li>
+<li>Bernhard Mainka: Extraktion und Analyse von Signalisierungs- und Mediendaten zur Abwehr von Telefon-Spam in Voice-over-IP-Netzen, Masterarbeit 2013</li>
+<li>Florian Saager: Entwicklung einer Offline-Angriffssoftware gegen Passworthashes mit GPU-Unterstützung, Bachelorarbeit 2015</li>
+<li>Lionel Djeukam: Security analysis and improvement of Apache OpenMeetings: Open source web conferencing system, Masterarbeit 2015</li>
+<li>Muhammad Ihsan Haikal Sukmana: Security Analysis of TrueCrypt: On-The-Fly-Encryption Software, Masterarbeit 2015</li>
+<li>Christian Mergelsberg: Die Entwicklung eines Messengers mit verschlüsselter Kommunikation unter Einsatz von Java Card, Bachelorarbeit 2016</li>
+<li>Thomas Becker: End-to-End encrypted voice communication based on smart cards, Masterarbeit 2016</li>
+<li>Alexander Santana Losada: Konzeption und Implementierung eines mobilen Zugangs- und Kontrollsystems für webbasierte Steuerungen unter besonderer Betrachtung sicherheitsrelevanter Aspekte, Masterarbeit 2017</li>
+<li>Nicole Porath: Analyse und Optimierung der Filesystemverschlüsselung mit Ext4, Masterarbeit 2017</li>
+<li>Kai Oberbeckmann: Secure Remote Updates for Electronic Components, Masterarbeit 2017</li>
+<li>Lina Zarzour: Cyber Security Maturity Assessment Model of an Information Security Threat Management Framework, Masterarbeit 2018</li>
+<li>Kathrin Heinemann: Sicherheits-, Stabilitäts- und Performanzanalyse der E-Learning Plattform Moodle mit Realisierung eines Prototyps auf LAMP-Basis, Bachelorarbeit 2018</li>
+<li>Abdul Wahab: Authentication and Authorization of Data within the IoT Ecosystem, Masterarbeit 2018</li>
+<li>Savneet Singh Saini: Evaluation of BACnet Vulnerabilities and Development of Security Controls, Masterarbeit 2018</li>
+<li>Hussain Khambaty: Analysis and Implementation of DNSSEC with IPv4 and IPv6, Masterarbeit 2018</li>
+<li>Karen Marilu Lopez Cevallos: Evaluation of Protection and Mitigation Strategies against Distributed Denial of Service Attacks in Virtualized or Cloud-based Environments, Masterarbeit 2019</li>
+<li>Yvonne Maria Schmitz: Security evaluation of OBD-II dongles, development of a connected car honeypot and analysis of the attack data, Masterarbeit 2020</li>
+<li>Alfred Debashish Bhowmick Papan: System Design, Analysis and Implementation of an Anti-Theft Alarm System of a Car, Masterarbeit 2020</li>
+<li>Mamoona Aslam: Analysis and Development of a Security Solution for VANET using Blockchain Technology in a simulated environment, Masterarbeit 2020</li>
+<li>Arowoiya Omoniyi Emmanuel: Analysis, Design and Implementation of a secure publish-subscribe Messaging System using Attribute-based Encryption, Masterarbeit 2020</li>
+<li>Timo Lucas: Untersuchung der Netzwerksicherheit von Siemens-Steuerungen in der chemischen Industrie, Masterarbeit 2021</li>
+<li>Julio Ibanez: Classification of Home Network Devices with Machine Learning from Network Traffic Flows, Masterarbeit 2022</li>
+<li>Lars Borggrewe: Implementierung und Evaluierung von CRYSTALS-Kyber auf einem 8-Bit AVR Mikrokontroller, Masterarbeit 2023</li>
+<li>Nico Werner Keller: Evaluation und exemplarische Integration von Fuzzing zur Identifizierung von Sicherheitslücken im JVM Umfeld, Bachelorarbeit 2023</li>
+<li>Carina Sonnberger: Eine Untersuchung und Implementierung des Hash-basierten Signaturverfahrens XMSS, Bachelorarbeit 2023</li>
+<li>Bastian Schetter: Der Einsatz sicherer Subsysteme in Mobilgeräten als Authentifizierungsfaktor im Unternehmenskontext, Masterarbeit 2024</li>
+<li>Merle Meyer: Hybrid Post-quantum Signatures and X.509 Certificates using the CRYSTALS-Dilithium Algorithm, Masterarbeit 2024</li>
+<li>Lars Christian Nickel: Entwicklung einer Webanwendung zur Public-Key Verschlüsselung von Dateien mit JavaScript, Bachelorarbeit 2025</li>
+<li>Kasimir Timmers: Entwicklung eines Verfahrens zur automatisierten Generierung und Dokumentation von Datenmanagementsoftware unter Berücksichtigung einschlägiger IT-Standards, Bachelorarbeit 2025</li>
+<li>Juan Carlos Rosales Cortes: Design and Deployment of a Headless Client for the Matrix Authentication Service, Masterarbeit 2026</li>
+<li>Vethun Kuganathan: Implementation, Evaluation and TLS 1.3 Integration of a Post-Quantum and Hybrid Key Establishment using CRYSTALS-Kyber on an ESP32, Masterarbeit 2026</li>
+<li>Carina Sonnberger: Tuning the hash-based signature schemes SPHINCS+ - Compressed, re-encoded, and pruned, Masterarbeit 2026</li>
+<li>Jens Welsch: Lattice-Based Zero-Knowledge Proofs and their Implementation on ARM Processors, Masterarbeit 2026</li>
+</ul>
+
+    </div>
+
+    
+
+
+    
+
+
+
+    
+
+    
+
+    
+
+
+  </div>
+</article>
+
+      
+
+    
+    
+
+    
+    
+    
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.4/imagesloaded.pkgd.min.js" integrity="sha256-lqvxZrPLtfffUl2G/e7szqSvPBILGbwmsGE1MKlOi0Q=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js" integrity="sha256-CBrpuqrMhXwcLLUd5tvQ4euBHCdh7wGlDfNz8vbu/iI=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.2.5/jquery.fancybox.min.js" integrity="sha256-X5PoE3KU5l+JcX+w09p/wHl9AzK333C4hJ2I9S5mD4M=" crossorigin="anonymous"></script>
+
+      
+
+      
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/highlight.min.js" integrity="sha256-aYTdUrn6Ow1DDgh5JTc3aDGnnju48y/1c8s1dgkYPQ8=" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/languages/r.min.js"></script>
+        
+      
+
+      
+      
+    
+
+    
+    
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.2.0/leaflet.js" integrity="sha512-lInM/apFSqyy1o6s89K4iQUKg6ppXEgsVxT35HbzUupEVRh2Eu9Wdl4tHj7dZO0s1uvplcYGmt3498TtHq+log==" crossorigin="anonymous"></script>
+    
+
+    
+    
+    <script>hljs.initHighlightingOnLoad();</script>
+    
+
+    
+    
+    <script>
+      const search_index_filename = "/index.json";
+      const i18n = {
+        'placeholder': "Search...",
+        'results': "results found",
+        'no_results': "No results found"
+      };
+      const content_type = {
+        'post': "Posts",
+        'project': "Projects",
+        'publication' : "Publications",
+        'talk' : "Talks"
+        };
+    </script>
+    
+
+    
+    
+
+    
+    
+    <script id="search-hit-fuse-template" type="text/x-template">
+      <div class="search-hit" id="summary-{{key}}">
+      <div class="search-hit-content">
+        <div class="search-hit-name">
+          <a href="{{relpermalink}}">{{title}}</a>
+          <div class="article-metadata search-hit-type">{{type}}</div>
+          <p class="search-hit-description">{{snippet}}</p>
+        </div>
+      </div>
+      </div>
+    </script>
+    
+
+    
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/3.2.1/fuse.min.js" integrity="sha256-VzgmKYmhsGNNN4Ph1kMW+BjoYJM2jV5i4IlFoeZA9XI=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/jquery.mark.min.js" integrity="sha256-4HLtjeVgH0eIB3aZ9mLYF6E8oU5chNdjU6p6rrXpl9U=" crossorigin="anonymous"></script>
+    
+
+    
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+      
+    
+    
+    
+    
+    <script src="/js/academic.min.16bbb3750feb7244c9bc409a5a4fe678.js"></script>
+
+    
+
+
+
+
+
+
+  
+  <div class="container">
+    <footer class="site-footer">
+  
+  <p class="powered-by">
+    <a href="/privacy/">Datenschutzerklärung</a>
+  </p>
+  
+
+  <p class="powered-by">
+    
+
+    Powered by the
+    <a href="https://sourcethemes.com/academic/" target="_blank" rel="noopener">Academic theme</a> for
+    <a href="https://gohugo.io" target="_blank" rel="noopener">Hugo</a>.
+
+    
+    <span class="float-right" aria-hidden="true">
+      <a href="#" id="back_to_top">
+        <span class="button_icon">
+          <i class="fas fa-chevron-up fa-2x"></i>
+        </span>
+      </a>
+    </span>
+    
+  </p>
+</footer>
+
+  </div>
+  
+
+  
+<div id="modal" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Cite</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <pre><code class="tex hljs"></code></pre>
+      </div>
+      <div class="modal-footer">
+        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
+          <i class="fas fa-copy"></i> Copy
+        </a>
+        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
+          <i class="fas fa-download"></i> Download
+        </a>
+        <div id="modal-error"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

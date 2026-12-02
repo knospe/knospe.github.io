@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Book on Heiko Knospe</title>
+    <link>https://knospe.github.io/categories/book/</link>
+    <description>Recent content in Book on Heiko Knospe</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 10 Oct 2019 00:00:00 +0000</lastBuildDate>
+    
+	    <atom:link href="https://knospe.github.io/categories/book/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>A Course in Cryptography</title>
+      <link>https://knospe.github.io/post/cryptobook/</link>
+      <pubDate>Thu, 10 Oct 2019 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/cryptobook/</guid>
+      <description>
+
+&lt;h2 id=&#34;a-course-in-cryptography&#34;&gt;A Course in Cryptography&lt;/h2&gt;
+
+&lt;p&gt;Mein neues Lehrbuch über Kryptographie ist jetzt bei AMS (American Mathematical Society) erschienen.&lt;/p&gt;
+
+&lt;p&gt;Eine Übersicht über den Inhalt und ein Preview von zwei Kapiteln &lt;a href=&#34;https://bookstore.ams.org/amstext-40&#34; target=&#34;_blank&#34;&gt;ist hier verfügbar&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;Bonus: &lt;a href=&#34;AMSTEXT-40-Flyer.pdf&#34; target=&#34;_blank&#34;&gt;mit diesem Flyer&lt;/a&gt; erhält man 20% Rabatt auf das Buch!&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

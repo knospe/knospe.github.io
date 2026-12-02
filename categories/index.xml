@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Categories on Heiko Knospe</title>
+    <link>https://knospe.github.io/categories/</link>
+    <description>Recent content in Categories on Heiko Knospe</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 16 Nov 2026 00:00:00 +0000</lastBuildDate>
+    
+	    <atom:link href="https://knospe.github.io/categories/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Paper</title>
+      <link>https://knospe.github.io/categories/paper/</link>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/categories/paper/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Schule/Hochschule</title>
+      <link>https://knospe.github.io/categories/schule/hochschule/</link>
+      <pubDate>Tue, 20 May 2025 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/categories/schule/hochschule/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Systeme</title>
+      <link>https://knospe.github.io/categories/systeme/</link>
+      <pubDate>Wed, 08 Sep 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/categories/systeme/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Book</title>
+      <link>https://knospe.github.io/categories/book/</link>
+      <pubDate>Thu, 10 Oct 2019 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/categories/book/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Number Theory</title>
+      <link>https://knospe.github.io/categories/number-theory/</link>
+      <pubDate>Sat, 20 Apr 2019 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/categories/number-theory/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

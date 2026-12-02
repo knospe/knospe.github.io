@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Cryptography on Heiko Knospe</title>
+    <link>https://knospe.github.io/tags/cryptography/</link>
+    <description>Recent content in Cryptography on Heiko Knospe</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    
+	    <atom:link href="https://knospe.github.io/tags/cryptography/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Preprint on Ideal Lattices, Ideal Class Groups and Parameter Choices for Ring-LWE</title>
+      <link>https://knospe.github.io/post/rlwe2/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/rlwe2/</guid>
+      <description>&lt;p&gt;The Ring Learning with Errors (RLWE) problem is widely believed to be computationally hard and underpins many modern lattice-based cryptographic  constructions. Its hardness is supported by a quantum worst-case to average-case reduction from the approximate Shortest Vector Problem (SVP) on ideal lattices to average-case instances of RLWE, established by Lyubashevsky, Peikert, and Regev.&lt;/p&gt;
+
+&lt;p&gt;In this work we study the influence of the algebraic structure of cyclotomic fields $K$ on the hardness of Ideal-SVP. We investigate how the ideal class group of cyclotomic fields influences the algorithms that find mildly short vectors in ideal lattices, following the approaches of Cramer, Ducas, Wesolowski (CDW), and Pellet-Mary, Hanrot, Stehlé (PHS).  Using the analytic class number formula, Iwasawa theory and Cohen-Lenstra-type heuristics, we analyse the size, the prime factors and the structure of class groups: the real class numbers $h^+(K)$ suggest slow polynomial growth,  while the relative class numbers $h^-(K)$ grow faster than exponentially in the degree.&lt;/p&gt;
+
+&lt;p&gt;We examine standard power-of-two parameters, where $h^+(K)=1$ is known or conjectured, and discuss prime cyclotomic fields, some with non-trivial $h^+(K)$, as candidate alternative parameter rings. We present concrete parameters and discuss efficiency tradeoffs.  We make no claim of improved security: such fields may only increase the cost of known class-group-based algorithms for approximate Ideal-SVP.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Seminar Talk on Ring-LWE, Ideal Lattices and Class Numbers</title>
+      <link>https://knospe.github.io/post/rlwe/</link>
+      <pubDate>Mon, 10 Nov 2025 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/rlwe/</guid>
+      <description>&lt;p&gt;The Ring Learning with Errors (RLWE) problem is widely believed to be computationally hard and underpins many modern cryptographic constructions. Its security is supported by a reduction from worst-case problems on ideal lattices to average-case instances of RLWE.&lt;/p&gt;
+
+&lt;p&gt;We introduce ideal lattices arising from cyclotomic fields and explain the RLWE problem. We then explore methods to find mildly short vectors in ideal lattices, emphasizing the role of the plus and the minus class groups. We consider the growth of class numbers and Iwasawa $\lambda$-invariants. Then we discuss different parameter choices for RLWE that can influence the hardness of the underlying approximate shortest vector problem.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>A Course in Cryptography</title>
+      <link>https://knospe.github.io/post/cryptobook/</link>
+      <pubDate>Thu, 10 Oct 2019 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/cryptobook/</guid>
+      <description>
+
+&lt;h2 id=&#34;a-course-in-cryptography&#34;&gt;A Course in Cryptography&lt;/h2&gt;
+
+&lt;p&gt;Mein neues Lehrbuch über Kryptographie ist jetzt bei AMS (American Mathematical Society) erschienen.&lt;/p&gt;
+
+&lt;p&gt;Eine Übersicht über den Inhalt und ein Preview von zwei Kapiteln &lt;a href=&#34;https://bookstore.ams.org/amstext-40&#34; target=&#34;_blank&#34;&gt;ist hier verfügbar&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;Bonus: &lt;a href=&#34;AMSTEXT-40-Flyer.pdf&#34; target=&#34;_blank&#34;&gt;mit diesem Flyer&lt;/a&gt; erhält man 20% Rabatt auf das Buch!&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

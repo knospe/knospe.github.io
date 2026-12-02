@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Systeme on Heiko Knospe</title>
+    <link>https://knospe.github.io/categories/systeme/</link>
+    <description>Recent content in Systeme on Heiko Knospe</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 08 Sep 2021 00:00:00 +0000</lastBuildDate>
+    
+	    <atom:link href="https://knospe.github.io/categories/systeme/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Top 10 position for TH Köln Team</title>
+      <link>https://knospe.github.io/post/telekom/</link>
+      <pubDate>Wed, 08 Sep 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/telekom/</guid>
+      <description>&lt;p&gt;Our contribution &lt;em&gt;Leveraging DNS and Machine Learning to protect Home Networks&lt;/em&gt; made it into the Top 10 of the international Telekom Challenge competetion.&lt;/p&gt;
+
+&lt;p&gt;DNS (Domain Name Service) is an essential Internet service and DNS also offers excellent opportunities as a security tool. We protect home networks by analyzing the DNS traffic using machine learning techniques. Our approach is to train a classifier to distinguish between clean domains names and malware domains and to go beyond static blacklists. We integrate the classifier into widely used DNS software (unbound), which can run on the CPE router. Subsequently, the traffic to domains that are classified as malicious is blocked.&lt;/p&gt;
+
+&lt;p&gt;Our TH Köln team members are students, research assistants and professors:
+Niklas Bärk,
+Jan Bollenbacher,
+Florian Heinrich,
+Heiko Knospe,
+Léon Lenzen,
+Marcel Möhn,
+David Morady,
+Beate Rhein.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

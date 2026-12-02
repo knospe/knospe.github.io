@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Recent &amp; Upcoming Talks on Heiko Knospe</title>
+    <link>https://knospe.github.io/talk0/</link>
+    <description>Recent content in Recent &amp; Upcoming Talks on Heiko Knospe</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 13 Sep 2022 12:00:00 +0000</lastBuildDate>
+    
+	    <atom:link href="https://knospe.github.io/talk0/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Distributions of Iwasawa lambda-invariants for Dirichlet Characters</title>
+      <link>https://knospe.github.io/talk0/dmv2022/</link>
+      <pubDate>Tue, 13 Sep 2022 12:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/talk0/dmv2022/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Measures and Series Expansions of p-adic L-Functions for Dirichlet Characters</title>
+      <link>https://knospe.github.io/talk0/dmv2021/</link>
+      <pubDate>Wed, 29 Sep 2021 11:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/talk0/dmv2021/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>The p-adic zeta function and a p-adic Euler constant</title>
+      <link>https://knospe.github.io/talk0/dmv2019/</link>
+      <pubDate>Wed, 25 Sep 2019 17:30:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/talk0/dmv2019/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>
