@@ -6,7 +6,7 @@
     <description>Recent content on Heiko Knospe</description>
     <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:39:51 +0200</lastBuildDate>
     
 	    <atom:link href="https://knospe.github.io/index.xml" rel="self" type="application/rss+xml" />
     
@@ -98,18 +98,9 @@
     </item>
     
     <item>
-      <title>Posts</title>
-      <link>https://knospe.github.io/post/</link>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://knospe.github.io/post/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title></title>
       <link>https://knospe.github.io/pub/</link>
-      <pubDate>Mon, 16 Nov 2026 13:39:51 +0200</pubDate>
+      <pubDate>Sun, 06 Dec 2026 03:39:51 +0200</pubDate>
       
       <guid>https://knospe.github.io/pub/</guid>
       <description>
@@ -117,6 +108,7 @@
 &lt;h2 id=&#34;publications&#34;&gt;Publications&lt;/h2&gt;
 
 &lt;ul&gt;
+&lt;li&gt;Knospe, H. (2026). &lt;A HREF=&#34;https://eprint.iacr.org/2026/3149&#34; TARGET=&#34;_blank&#34;&gt;Ideal Lattices, Ideal Class Groups and Parameter Choices for Ring-LWE&lt;/A&gt;, Cryptology ePrint Archive, Paper 2026&amp;#47;3149. &lt;a href=&#34;https://eprint.iacr.org/2026/3149&#34; target=&#34;_blank&#34;&gt;https://eprint.iacr.org/2026/3149&lt;/a&gt;.&lt;br /&gt;&lt;/li&gt;
 &lt;li&gt;Knospe, H., Shen, J., van Peski, R. (2026). &lt;A HREF=&#34;https://arxiv.org/pdf/2611.17706&#34; TARGET=&#34;_blank&#34;&gt;Refined random matrix conjectures for zeros of p-adic L-functions&lt;/A&gt;, ArXiv e-prints 2611.17706. &lt;a href=&#34;https://arxiv.org/abs/2611.17706&#34; target=&#34;_blank&#34;&gt;https://arxiv.org/abs/2611.17706&lt;/a&gt;.&lt;/li&gt;
 &lt;li&gt;Knospe, H. (2026). &lt;A HREF=&#34;https://link.springer.com/article/10.1007/s40993-026-00762-x&#34; TARGET=&#34;_blank&#34;&gt;Special values of p-adic L-functions and Iwasawa lambda-invariants of Dirichlet characters&lt;/A&gt;. Res. number theory 12, 76.&lt;/li&gt;
 &lt;li&gt;Knospe, H., D&amp;#261;browski, A. (2025). &lt;A HREF=&#34;https://arxiv.org/pdf/2508.02607.pdf&#34; TARGET=&#34;_blank&#34;&gt;On a multiplicative non-Hecke twist of motivic L-functions&lt;/A&gt;, ArXiv e-prints 2508.02607. &lt;a href=&#34;https://arxiv.org/abs/2508.02607&#34; target=&#34;_blank&#34;&gt;https://arxiv.org/abs/2508.02607&lt;/a&gt;.&lt;/li&gt;
@@ -214,6 +206,15 @@ of abelian varieties at primes of non-ordinary reduction&lt;/A&gt;,
 manuscripta math. 87, S. 225-258, 1995.&lt;/li&gt;
 &lt;/ul&gt;
 </description>
+    </item>
+    
+    <item>
+      <title>Posts</title>
+      <link>https://knospe.github.io/post/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/</guid>
+      <description></description>
     </item>
     
     <item>
