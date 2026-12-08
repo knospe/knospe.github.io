@@ -6,7 +6,7 @@
     <description>Recent content on Heiko Knospe</description>
     <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 03:39:51 +0200</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
     
 	    <atom:link href="https://knospe.github.io/index.xml" rel="self" type="application/rss+xml" />
     
@@ -95,6 +95,15 @@
 &lt;li&gt;Jens Welsch: Lattice-Based Zero-Knowledge Proofs and their Implementation on ARM Processors, Masterarbeit 2026&lt;/li&gt;
 &lt;/ul&gt;
 </description>
+    </item>
+    
+    <item>
+      <title>Posts</title>
+      <link>https://knospe.github.io/post/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/post/</guid>
+      <description></description>
     </item>
     
     <item>
@@ -206,15 +215,6 @@ of abelian varieties at primes of non-ordinary reduction&lt;/A&gt;,
 manuscripta math. 87, S. 225-258, 1995.&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-    </item>
-    
-    <item>
-      <title>Posts</title>
-      <link>https://knospe.github.io/post/</link>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://knospe.github.io/post/</guid>
-      <description></description>
     </item>
     
     <item>

@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en-us">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="generator" content="Source Themes Academic 4.4.0">
+
+  
+
+  
+  
+  
+  
+  
+    
+    
+    
+  
+  
+
+  <meta name="author" content="Heiko Knospe">
+
+  
+  
+  
+    
+  
+  <meta name="description" content="Von der ersten Veröffentlichung durch Diffie und Hellman 1976 bis zu den aktuellen Entwicklungen der Post-Quanten-Kryptographie.">
+
+  
+  <link rel="alternate" hreflang="en-us" href="https://knospe.github.io/post/dh/">
+
+  
+
+
+  
+
+  
+  
+  
+  <meta name="theme-color" content="#3f51b5">
+  
+
+  
+  
+  
+  
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.0/css/all.css" integrity="sha384-aOkxzJ5uQz7WBObEZcHvV5JvRW3TUc2rNPA7pe3AwnsUohiw1Vj2Rgx2KSOkF5+h" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.2.5/jquery.fancybox.min.css" integrity="sha256-ygkqlh3CYSUri3LhQxzdcm0n1EQvH2Y+U5S2idbLtxs=" crossorigin="anonymous">
+
+    
+    
+    
+      
+    
+    
+      
+      
+        
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/styles/github.min.css" crossorigin="anonymous" title="hl-light">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/styles/dracula.min.css" crossorigin="anonymous" title="hl-dark" disabled>
+        
+      
+    
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.2.0/leaflet.css" integrity="sha512-M2wvCLH6DSRazYeZRIm1JnYyh22purTM+FDB5CsyxtQJYeKq83arPe5wgbNmcFXGqiSH2XR8dT/fJISVA1r/zQ==" crossorigin="anonymous">
+    
+
+    
+
+  
+
+  
+  
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:400,700|Roboto:400,400italic,700|Roboto+Mono&display=swap">
+  
+
+  
+  
+  
+  <link rel="stylesheet" href="/css/academic.min.0048c0cde5b19476bda61a1524b12b84.css">
+
+  
+
+  
+  
+  
+
+  
+
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="icon" type="image/png" href="/img/icon.png">
+  <link rel="apple-touch-icon" type="image/png" href="/img/icon-192.png">
+
+  <link rel="canonical" href="https://knospe.github.io/post/dh/">
+
+  
+  
+  
+  
+    
+    
+  
+  <meta property="twitter:card" content="summary">
+  
+  <meta property="twitter:site" content="@knospe">
+  <meta property="twitter:creator" content="@knospe">
+  
+  <meta property="og:site_name" content="Heiko Knospe">
+  <meta property="og:url" content="https://knospe.github.io/post/dh/">
+  <meta property="og:title" content="50 Jahre Public-Key-Kryptographie | Heiko Knospe">
+  <meta property="og:description" content="Von der ersten Veröffentlichung durch Diffie und Hellman 1976 bis zu den aktuellen Entwicklungen der Post-Quanten-Kryptographie."><meta property="og:image" content="https://knospe.github.io/img/icon-192.png">
+  <meta property="twitter:image" content="https://knospe.github.io/img/icon-192.png"><meta property="og:locale" content="en-us">
+  
+  <meta property="article:published_time" content="2026-12-08T00:00:00&#43;00:00">
+  
+  <meta property="article:modified_time" content="2026-12-08T00:00:00&#43;00:00">
+  
+
+  
+
+
+  
+
+
+
+
+
+  <title>50 Jahre Public-Key-Kryptographie | Heiko Knospe</title>
+
+</head>
+
+<body id="top" data-spy="scroll" data-offset="70" data-target="#TableOfContents" >
+
+  <aside class="search-results" id="search">
+  <div class="container">
+    <section class="search-header">
+
+      <div class="row no-gutters justify-content-between mb-3">
+        <div class="col-6">
+          <h1>Search</h1>
+        </div>
+        <div class="col-6 col-search-close">
+          <a class="js-search" href="#"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div id="search-box">
+        
+        <input name="q" id="search-query" placeholder="Search..." autocapitalize="off"
+        autocomplete="off" autocorrect="off" spellcheck="false" type="search">
+        
+      </div>
+
+    </section>
+    <section class="section-search-results">
+
+      <div id="search-hits">
+        
+      </div>
+
+    </section>
+  </div>
+</aside>
+
+
+  
+<nav class="navbar navbar-light fixed-top navbar-expand-lg py-0 compensate-for-scrollbar" id="navbar-main">
+  <div class="container">
+
+    
+      <a class="navbar-brand" href="/">Heiko Knospe</a>
+      
+      <button type="button" class="navbar-toggler" data-toggle="collapse"
+              data-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span><i class="fas fa-bars"></i></span>
+      </button>
+      
+
+    
+    <div class="collapse navbar-collapse" id="navbar">
+
+      
+      
+      <ul class="navbar-nav mr-auto">
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#about"><span>Home</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#posts"><span>Posts</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#projects"><span>Projects</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/courses/"><span>Courses</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/theses/"><span>Theses</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+
+        
+        
+        
+        
+        
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/pub/"><span>Publications</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#contact"><span>Contact</span></a>
+        </li>
+
+        
+        
+
+      
+      </ul>
+      <ul class="navbar-nav ml-auto">
+      
+
+        
+
+        
+        <li class="nav-item">
+          <a class="nav-link js-search" href="#"><i class="fas fa-search" aria-hidden="true"></i></a>
+        </li>
+        
+
+        
+
+        
+        <li class="nav-item">
+          <a class="nav-link js-dark-toggle" href="#"><i class="fas fa-moon" aria-hidden="true"></i></a>
+        </li>
+        
+
+      </ul>
+
+    </div>
+  </div>
+</nav>
+
+
+  <article class="article" itemscope itemtype="http://schema.org/Article">
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  
+  
+  
+<div class="article-container pt-3">
+  <h1 itemprop="name">50 Jahre Public-Key-Kryptographie</h1>
+
+  
+  <p class="page-subtitle">Ein Beitrag zum Jubiläum von Heiko Knospe</p>
+  
+
+  
+    
+
+
+
+<meta content="2026-12-08 00:00:00 &#43;0000 UTC" itemprop="datePublished">
+<meta content="2026-12-08 00:00:00 &#43;0000 UTC" itemprop="dateModified">
+
+<div class="article-metadata">
+
+  
+  
+  
+  
+  <div>
+    
+
+
+
+  <span itemprop="author name" itemtype="http://schema.org/Person"><a href="/authors/admin/">Heiko Knospe</a></span>
+
+  </div>
+  
+  
+
+  
+  <span class="article-date">
+    
+    
+      
+    
+    <time>Dec 8, 2026</time>
+  </span>
+  
+
+  
+
+  
+  <span class="middot-divider"></span>
+  <span class="article-reading-time">
+    8 min read
+  </span>
+  
+
+  
+  
+  
+
+  
+  
+
+  
+    
+
+  
+
+</div>
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+</div>
+
+
+
+  <div class="article-container">
+
+    <div class="article-style" itemprop="articleBody">
+      <p>Vor 50 Jahren, im November 1976, veröffentlichen die Amerikaner Whitfield Diffie und Martin Hellman in den IEEE Transactions on Information Theory einen wissenschaftlichen Artikel, der heute große Bedeutung für die Sicherheit im Internet hat. Nicht ganz unbescheiden wählten die Autoren den Titel “New Directions in Cryptography”. Bereits in der Einleitung sagten sie voraus, dass mit der Entwicklung preiswerter Computerchips eine Revolution der Kryptographie bevorstehe. In ihrem Beitrag beschreiben Diffie und Hellman dann ein neues Public-Key-Verfahren, mit dem zwei Kommunikationspartner einen geheimen Schlüssel vereinbaren können, ohne ihn übertragen zu müssen.</p>
+
+<p>Verschlüsselungsverfahren waren auch damals schon lange bekannt und wurden nicht zuletzt durch das Militär zum Schutz geheimer Nachrichten eingesetzt. Legendär sind die Enigma-Verschlüsselungsmaschinen der deutschen Wehrmacht und der Erfolg der Codebrecher um Alan Turing in Bletchley Park in England während des Zweiten Weltkriegs. In den folgenden Jahrzehnten gab es Fortschritte bei den theoretischen Grundlagen und den verwendeten Verfahren. Ungelöst blieb aber lange Zeit das Problem, auf welche Weise man einen geheimen Schlüssel austauschen kann, wenn die Verbindung über einen unsicheren Kanal erfolgt und abgehört werden kann.</p>
+
+<p>Kryptographische Entwicklungen waren lange Zeit eine Domäne des Militärs, der Geheimdienste, ausgewählter Forschungseinrichtungen und Firmen wie IBM, mit denen die Dienste zusammenarbeiteten. Die Forscher Diffie und Hellman waren aber an der Sicherheit privater und ziviler Kommunikation interessiert und wollten kryptographische Verfahren unabhängig von den Geheimdiensten entwickeln und veröffentlichen. Das gilt insbesondere für Whitfield Diffie, eine imposante Gestalt mit langen Haaren und Buffalo-Bill-Bart, der zudem exotische Tiere sammelte. Er hatte 1965 ein Bachelorstudium in Mathematik am MIT mit eher mäßigem Erfolg beendet, wollte einer Einberufung für den Vietnamkrieg entgehen und entwickelte nach dem Studium zunächst für die MITRE Corporation Mathematik-Software. Diffie hatte früh erkannt, dass die Sicherheit und Authentizität von Daten nicht nur für militärische Zwecke, sondern auch für geschäftliche und alltägliche Anwendungen wichtig werden würde. Er war fasziniert von David Kahns monumentalem, tausendseitigem Werk “The Codebreakers” über die Geschichte der Kryptographie. Zu Beginn der 1970er Jahre war es wegen der Geheimhaltung generell schwer, Informationen über aktuelle Entwicklungen auf dem Gebiet zu bekommen. Diffie arbeitete zu dieser Zeit an einem Institut für künstliche Intelligenz in Stanford, das von John McCarthy geleitet wurde, einem der frühen KI-Pioniere. Er entschloss sich dann zu einem mutigen Schritt: Er kündigte seinen Job und reiste mit seiner Partnerin Mary Fischer 1973 und 1974 quer durch die USA, um Fachgespräche mit Wissenschaftlern zu führen, die bereit waren, mit ihm über Kryptographie zu sprechen. Schließlich bekam er von Alan Konheim, der die Mathematikabteilung bei IBM leitete, den entscheidenden Tipp, dass Martin Hellman, ein Stanford-Professor, sich mit ähnlichen Fragen wie er beschäftigen würde. Hellman war eigentlich auf dem Gebiet der Informationstheorie tätig, interessierte sich aber auch für Kryptographie und wollte unabhängig vom Geheimdienst NSA auf diesem Gebiet forschen. Diffies anfangs noch nebulöse Ideen über ein kryptographisches Verfahren mit öffentlichen Schlüsseln kamen da zum richtigen Zeitpunkt. Zunächst fehlten ihnen noch konkrete Algorithmen, bis sie 1976 dann ihre bahnbrechende Methode zur Schlüsselvereinbarung entdeckten, die später nach Diffie und Hellman benannt wurde. Für ihre grundlegenden Beiträge erhielten sie den Turing Award für das Jahr 2015, die höchste Auszeichnung der Informatik, die häufig mit dem Nobelpreis verglichen wird.</p>
+
+<p>Aus heutiger Sicht ist der Diffie-Hellman-Schlüsselaustausch erstaunlich einfach: Das klassische Verfahren verwendet das Potenzieren modulo einer großen Primzahl. Die Sicherheit des Verfahrens beruht auf der Annahme, dass sich bei geeigneter Parameterwahl der vereinbarte geheime Schlüssel auf klassischen Computern nicht effizient aus den ausgetauschten öffentlichen Werten berechnen lässt. Für den Schutz gegen aktive Angriffe ist zusätzlich auch eine Authentisierung der öffentlichen Schlüssel erforderlich. Diffie und Hellman entwickelten auch die Konzepte für eine Verschlüsselung mit einem öffentlichen Schlüssel und die Idee einer digitalen Signatur. Als möglichen Baustein dafür beschrieben sie eine “Einwegfunktion mit Hintertür”. Für die Verschlüsselung und die Signatur fehlte ihnen aber noch eine konkrete Funktion, die dann ein Jahr später (1977) von Ron Rivest, Adi Shamir und Leonard Adleman (“RSA”) am MIT gefunden wurde. Lange Zeit schien RSA das gegenüber Diffie-Hellman vielseitigere Verfahren zu sein, das sich mit zunehmender Verbreitung von Computern in den 1980er und 1990er Jahren durchsetzte. Die RSA-Entdecker wurden dann auch bereits 2002 mit dem Turing Award ausgezeichnet. Wesentlich zum Erfolg von RSA haben auch die geschickte Vermarktung des zugehörigen Patentes durch die Firma RSA Data Security und der Einsatz ihres damaligen Geschäftsführers James Bidzos beigetragen. Ein Patent auf das Diffie-Hellman-Verfahren wurde zwar in den USA erteilt, die Vermarktung war aber im Vergleich zu RSA weniger erfolgreich. Das Umfeld war in den ersten Jahren noch recht schwierig, da zunächst ein breiter kommerzieller Markt fehlte und die neuen Public-Key-Verfahren zudem eine vergleichsweise hohe Rechenleistung erforderten. Erst ab Mitte der 1980er Jahre wurden die Verfahren zunehmend für kommerzielle Software interessant. Hinzu kam, dass der amerikanische Geheimdienst NSA die öffentliche Verfügbarkeit von sicheren Codes als eine Bedrohung der Sicherheit des Landes ansah. Die US-Regierung beschränkte viele Jahre den Export starker Kryptographie, so dass viele internationale Softwareversionen mit verkürzten Schlüsseln ausgestattet wurden. Gleichzeitig entstanden aber auch unabhängige Krypto-Gruppen wie die Cypherpunks, die sich gegen die Beschränkungen wehrten und freie Software entwickelten und verbreiteten. Einige Bekanntheit erlangte die Software PGP (“Pretty Good Privacy”) zur Verschlüsselung und Signatur von Daten und E-Mails, die Phil Zimmermann 1991 erstmals veröffentlichte. Erst im Jahr 2000 wurden die Exportregelungen für Kryptographie in den USA dann erheblich gelockert.</p>
+
+<p>Das RSA-Verfahren verwendet ein Produkt von zwei großen geheimen Primzahlen. Wer dieses Produkt (als Teil des öffentlichen Schlüssels) in seine beiden Primfaktoren zerlegt, kann damit RSA brechen. Die mathematischen Grundlagen von RSA sind ähnlich einfach wie die von Diffie-Hellman und lange Zeit gehörte die Erläuterung dieses Verfahrens geradezu zur allgemeinen “Folklore” von Vorträgen über Mathematik und Kryptographie. Eine Volte der Geschichte der Public-Key-Kryptographie ist aber, dass das lange Zeit vorherrschende RSA-Verfahren heute zumindest für den Schlüsseltransport an Bedeutung verloren hat, weil es sich als zu unflexibel erwiesen hat, keine “Perfect Forward Secrecy” bietet und es zudem einige Fortschritte bei den Angriffen gegen RSA gegeben hat. Die Schlüssellängen sicherer Varianten von RSA sind heute recht lang, so dass andere Verfahren bevorzugt werden. Der von Diffie und Hellman entwickelte Schlüsselaustausch ist hingegen sehr flexibel und omnipräsent im Internet: Das Verfahren wird heute auf der Basis von elliptischen Kurven verwendet und ist in viele wichtige Sicherheitsprotokolle im Internet integriert, sei es die sichere Kommunikation mit Webservern, der Versand oder der Abruf von E-Mails, die Verbindung zu Serversystemen oder der Zugang zu privaten Netzen. Auch auf leistungsfähigen Rechnern werden die Public-Key-Verfahren aber nicht zur Verschlüsselung von großen Datenmengen verwendet, sondern vor allem beim Verbindungsaufbau, der Schlüsselvereinbarung und beim Nachweis der Authentizität. Die eigentlichen Daten werden dann mit schnellen symmetrischen Verfahren gesichert, die ausschließlich geheime Schlüssel verwenden. Auch mit hohem Rechenaufwand lassen sich die heutigen kryptographischen Verfahren bei geeigneter Parameterwahl und korrekter Implementierung aktuell kaum angreifen. Die meisten Cybersicherheitsvorfälle haben andere Gründe, etwa Software-Schwachstellen oder unzureichende Authentifizierung.</p>
+
+<p>Die Geschichte der Public-Key-Kryptographie bietet allerdings noch einige Überraschungen: Ansätze und Lösungen existierten bereits vor 1976, die allerdings nicht veröffentlicht wurden. Ralph Merkle hatte bereits 1974 ein eigenes Verfahren zum Schlüsselaustausch über einen unsicheren Kanal entwickelt. Zu diesem Zeitpunkt war Merkle allerdings noch Student in Berkeley und sein Professor verstand das Konzept nicht. Auch der Versuch einer Veröffentlichung scheiterte zunächst. Die von ihm entwickelten Puzzles zum Schlüsselaustausch waren zwar im Vergleich zum Diffie-Hellman-Verfahren wenig effizient, aber die bahnbrechende Idee war damit vorhanden. Sein Beitrag wurde von Diffie und Hellman in ihrem Artikel auch ausdrücklich erwähnt. Erst 1997 wurde dann bekannt, dass drei Wissenschaftler des britischen Geheimdienstes GCHQ schon vorher Public-Key-Verfahren entdeckt hatten. James Ellis beschrieb die Idee einer “nicht-geheimen” Verschlüsselung bereits 1970. Clifford Cocks entdeckte dann 1973 ein Verschlüsselungsverfahren und Malcolm Williamson 1974 eine Schlüsselvereinbarung, die den späteren RSA- und Diffie-Hellman-Verfahren entsprachen. Allerdings durften sie ihre Ergebnisse nicht veröffentlichen und erhielten dafür auch lange Zeit keine öffentliche Anerkennung.</p>
+
+<p>Nach 50 Jahren zeichnet sich allerdings die Ablösung des legendären Diffie-Hellman-Verfahrens ab, und aktuelle Entwicklungen könnten diesen Prozess beschleunigen. Dass hinreichend große Quantencomputer RSA und Diffie-Hellman einschließlich der Varianten auf elliptischen Kurven im Prinzip brechen können, ist seit Langem bekannt. Zurzeit sind diese Computer, die auf den Gesetzen der Quantenmechanik basieren, noch nicht groß und stabil genug, um diesen Verfahren mit den heute verwendeten Schlüssellängen gefährlich zu werden. Das kann sich aber ändern. Schon heute besteht das Risiko, dass Angreifer verschlüsselte Daten aufzeichnen und später entschlüsseln. Auch langfristig gültige Signaturen sind betroffen: Wer den privaten Schlüssel später berechnen kann, könnte Dokumente fälschen, die dann scheinbar gültig signiert sind.</p>
+
+<p>Inzwischen wurden optimierte Quantenschaltkreise bekannt, die den Aufwand an Quantenbits und Quantengattern für solche Angriffe deutlich senken. Außerdem wurden neue klassische Algorithmen für das Diffie-Hellman-Problem auf elliptischen Kurven veröffentlicht, die einen „subexponentiellen“ Aufwand haben und für deren Entwicklung KI eine Rolle spielte. Nach bisherigem Kenntnisstand sind diese Angriffe noch nicht praktisch durchführbar, weitere Fortschritte sind aber nicht auszuschließen.</p>
+
+<p>Erste Post-Quanten-Verfahren sind bereits standardisiert; sie sollen Sicherheit gegen Quantencomputer bieten. Diese Algorithmen unterscheiden sich stark von den Klassikern Diffie-Hellman und RSA und beruhen insbesondere auf hochdimensionalen Gittern. Sie lassen sich auf klassischen Computern und Smartphones einsetzen, erfordern aber Anpassungen an Protokollen und Software. Im Web sind heute bereits, von den Benutzern weitgehend unbemerkt, Hybridverfahren im Einsatz, die Diffie-Hellman auf elliptischen Kurven mit den neuen Post-Quanten-Algorithmen kombinieren. Ende November 2026 wurde nun ein von einem KI-Modell gefundener Quantenalgorithmus veröffentlicht, der die Sicherheit der Gitterprobleme hinter den neuen Standards asymptotisch infrage stellt. Er betrifft strukturierte Gitter über Ringen, deren Grad eine Zweierpotenz ist, und ist bei den standardisierten Parametern nach bisherigen Analysen weit von einem praktischen Angriff entfernt. Die Umstellung wird deshalb weiterhin empfohlen.</p>
+
+<p>Die langfristige Entwicklung der Public-Key-Kryptographie ist nach diesen Entwicklungen offen. Ob und wann Diffie-Hellman komplett ersetzt wird und welche neuen Verfahren sich durchsetzen werden, lässt sich heute nur schwer vorhersagen.</p>
+
+    </div>
+
+    
+
+
+    
+
+<div class="article-tags">
+  
+  <a class="badge badge-light" href="/tags/cryptography/">Cryptography</a>
+  
+</div>
+
+
+
+    
+      
+
+
+
+
+
+
+
+
+  
+  
+    
+  
+  
+
+
+
+
+
+  
+  
+  
+    
+  
+  
+  <div class="media author-card" itemscope itemtype="http://schema.org/Person">
+    
+      
+      <img class="portrait mr-3" src="/authors/admin/avatar_hue4e9f151163ad959da5ae12657850880_7339_250x250_fill_q90_lanczos_center.jpg" itemprop="image" alt="Avatar">
+    
+
+    <div class="media-body">
+      <h5 class="card-title" itemprop="name"><a href="https://knospe.github.io/">Heiko Knospe</a></h5>
+      <h6 class="card-subtitle">Professor für Mathematik in der Nachrichtentechnik</h6>
+      <p class="card-text" itemprop="description">My research interests include number theory, Iwasawa theory, cryptography and network security.</p>
+      <ul class="network-icon" aria-hidden="true">
+        
+          
+          
+          
+            
+          
+          
+          
+          
+          
+            
+          
+          <li>
+            <a itemprop="sameAs" href="/#contact" >
+              <i class="fas fa-envelope"></i>
+            </a>
+          </li>
+        
+          
+          
+          
+            
+          
+          
+          
+          
+          
+            
+          
+          <li>
+            <a itemprop="sameAs" href="https://twitter.com/knospe" target="_blank" rel="noopener">
+              <i class="fab fa-twitter"></i>
+            </a>
+          </li>
+        
+          
+          
+          
+            
+          
+          
+          
+          
+          
+            
+          
+          <li>
+            <a itemprop="sameAs" href="https://github.com/knospe" target="_blank" rel="noopener">
+              <i class="fab fa-github"></i>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+
+
+
+      
+      
+      <div class="article-widget">
+        <div class="hr-light"></div>
+        <h3>Related</h3>
+        <ul>
+          
+          <li><a href="/post/rlwe2/">Preprint on Ideal Lattices, Ideal Class Groups and Parameter Choices for Ring-LWE</a></li>
+          
+          <li><a href="/post/rlwe/">Seminar Talk on Ring-LWE, Ideal Lattices and Class Numbers</a></li>
+          
+          <li><a href="/post/cryptobook/">A Course in Cryptography</a></li>
+          
+        </ul>
+      </div>
+      
+    
+
+    
+
+    
+
+
+  </div>
+</article>
+
+      
+
+    
+    
+
+    
+    
+    
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.4/imagesloaded.pkgd.min.js" integrity="sha256-lqvxZrPLtfffUl2G/e7szqSvPBILGbwmsGE1MKlOi0Q=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js" integrity="sha256-CBrpuqrMhXwcLLUd5tvQ4euBHCdh7wGlDfNz8vbu/iI=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.2.5/jquery.fancybox.min.js" integrity="sha256-X5PoE3KU5l+JcX+w09p/wHl9AzK333C4hJ2I9S5mD4M=" crossorigin="anonymous"></script>
+
+      
+
+      
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/highlight.min.js" integrity="sha256-aYTdUrn6Ow1DDgh5JTc3aDGnnju48y/1c8s1dgkYPQ8=" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/languages/r.min.js"></script>
+        
+      
+
+      
+      
+    
+
+    
+    
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.2.0/leaflet.js" integrity="sha512-lInM/apFSqyy1o6s89K4iQUKg6ppXEgsVxT35HbzUupEVRh2Eu9Wdl4tHj7dZO0s1uvplcYGmt3498TtHq+log==" crossorigin="anonymous"></script>
+    
+
+    
+    
+    <script>hljs.initHighlightingOnLoad();</script>
+    
+
+    
+    
+    <script>
+      const search_index_filename = "/index.json";
+      const i18n = {
+        'placeholder': "Search...",
+        'results': "results found",
+        'no_results': "No results found"
+      };
+      const content_type = {
+        'post': "Posts",
+        'project': "Projects",
+        'publication' : "Publications",
+        'talk' : "Talks"
+        };
+    </script>
+    
+
+    
+    
+
+    
+    
+    <script id="search-hit-fuse-template" type="text/x-template">
+      <div class="search-hit" id="summary-{{key}}">
+      <div class="search-hit-content">
+        <div class="search-hit-name">
+          <a href="{{relpermalink}}">{{title}}</a>
+          <div class="article-metadata search-hit-type">{{type}}</div>
+          <p class="search-hit-description">{{snippet}}</p>
+        </div>
+      </div>
+      </div>
+    </script>
+    
+
+    
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/3.2.1/fuse.min.js" integrity="sha256-VzgmKYmhsGNNN4Ph1kMW+BjoYJM2jV5i4IlFoeZA9XI=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/jquery.mark.min.js" integrity="sha256-4HLtjeVgH0eIB3aZ9mLYF6E8oU5chNdjU6p6rrXpl9U=" crossorigin="anonymous"></script>
+    
+
+    
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+      
+    
+    
+    
+    
+    <script src="/js/academic.min.16bbb3750feb7244c9bc409a5a4fe678.js"></script>
+
+    
+
+
+
+
+
+
+  
+  <div class="container">
+    <footer class="site-footer">
+  
+  <p class="powered-by">
+    <a href="/privacy/">Datenschutzerklärung</a>
+  </p>
+  
+
+  <p class="powered-by">
+    
+
+    Powered by the
+    <a href="https://sourcethemes.com/academic/" target="_blank" rel="noopener">Academic theme</a> for
+    <a href="https://gohugo.io" target="_blank" rel="noopener">Hugo</a>.
+
+    
+    <span class="float-right" aria-hidden="true">
+      <a href="#" id="back_to_top">
+        <span class="button_icon">
+          <i class="fas fa-chevron-up fa-2x"></i>
+        </span>
+      </a>
+    </span>
+    
+  </p>
+</footer>
+
+  </div>
+  
+
+  
+<div id="modal" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Cite</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <pre><code class="tex hljs"></code></pre>
+      </div>
+      <div class="modal-footer">
+        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
+          <i class="fas fa-copy"></i> Copy
+        </a>
+        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
+          <i class="fas fa-download"></i> Download
+        </a>
+        <div id="modal-error"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
