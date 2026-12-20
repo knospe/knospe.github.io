@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Zahlentheorie on Heiko Knospe</title>
+    <link>https://knospe.github.io/tags/zahlentheorie/</link>
+    <description>Recent content in Zahlentheorie on Heiko Knospe</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    
+	    <atom:link href="https://knospe.github.io/tags/zahlentheorie/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Iwasawa</title>
+      <link>https://knospe.github.io/project/iwasawa/</link>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/project/iwasawa/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Power series</title>
+      <link>https://knospe.github.io/project/powerseries/</link>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/project/powerseries/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

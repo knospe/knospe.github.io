@@ -13,6 +13,11 @@
   </url>
   
   <url>
+    <loc>https://knospe.github.io/project/iwasawa/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
     <loc>https://knospe.github.io/project/freiraum/</loc>
     <lastmod>2025-04-02T00:00:00+00:00</lastmod>
   </url>
@@ -25,6 +30,11 @@
   <url>
     <loc>https://knospe.github.io/project/hm4mint/</loc>
     <lastmod>2016-04-27T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://knospe.github.io/project/powerseries/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
   </url>
   
   <url>
@@ -68,6 +78,26 @@
   </url>
   
   <url>
+    <loc>https://knospe.github.io/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://knospe.github.io/project/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://knospe.github.io/tags/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://knospe.github.io/tags/zahlentheorie/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
     <loc>https://knospe.github.io/authors/admin/</loc>
     <lastmod>2026-12-08T00:00:00+00:00</lastmod>
   </url>
@@ -88,17 +118,7 @@
   </url>
   
   <url>
-    <loc>https://knospe.github.io/</loc>
-    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
     <loc>https://knospe.github.io/post/</loc>
-    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://knospe.github.io/tags/</loc>
     <lastmod>2026-12-08T00:00:00+00:00</lastmod>
   </url>
   
@@ -144,11 +164,6 @@
   
   <url>
     <loc>https://knospe.github.io/tags/hochschule/</loc>
-    <lastmod>2025-09-01T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://knospe.github.io/project/</loc>
     <lastmod>2025-09-01T00:00:00+00:00</lastmod>
   </url>
   

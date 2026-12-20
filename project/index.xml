@@ -6,10 +6,19 @@
     <description>Recent content in Projects on Heiko Knospe</description>
     <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 01 Sep 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
     
 	    <atom:link href="https://knospe.github.io/project/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>Iwasawa</title>
+      <link>https://knospe.github.io/project/iwasawa/</link>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/project/iwasawa/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>mathe:buddy</title>
@@ -35,6 +44,15 @@
       <pubDate>Wed, 27 Apr 2016 00:00:00 +0000</pubDate>
       
       <guid>https://knospe.github.io/project/hm4mint/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Power series</title>
+      <link>https://knospe.github.io/project/powerseries/</link>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://knospe.github.io/project/powerseries/</guid>
       <description></description>
     </item>
     
